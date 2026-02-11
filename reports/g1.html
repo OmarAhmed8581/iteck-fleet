@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Generate Vehicle Report PDF</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    #pdf-content {
+      width: 80%;
+      margin: auto;
+      padding: 20px;
+      background: #fff;
+    }
+
+    .vehicle-section {
+      page-break-before: always;
+      margin-bottom: 40px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid #ccc;
+    }
+
+    h2,
+    h3 {
+      text-align: center;
+      color: #333;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th,
+    td {
+      border: 1px solid black;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f2f2f2;
+    }
+
+    button {
+      display: block;
+      margin: 20px auto;
+      padding: 10px 20px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="pdf-content">
+    <!-- <h1>Movement Report</h1> -->
+  </div>
+
+  <button onclick="apiCall()">Click Here</button>
+  <button onclick="generatePDF()" style="visibility: hidden" id="reportBtn"></button>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+  <script>
+    let data;
+    /*function apiCall1() {
+          $.ajax({
+              url: './movementReport.json',
+              type: 'get',
+              success: function (res) {
+                  data = res;
+                  console.log(data);
+              },
+          });
+      }
+      apiCall1();*/
+  </script>
+
+  <script>
+    !(function (n) {
+      if (!window.cnx) {
+        (window.cnx = {}), (window.cnx.cmd = []);
+        var t = n.createElement('iframe');
+        t.src = 'javascript:false';
+        (t.display = 'none'),
+          (t.onload = function () {
+            var n = t.contentWindow.document,
+              c = n.createElement('script');
+            (c.src =
+              '//cd.connatix.com/connatix.player.js?cid=ecbe7164-e3a1-480d-a223-ae612c2f1530&pid=fac5f6b7-87ca-43b3-87ad-2258a9cafd91'),
+              c.setAttribute('async', '1'),
+              c.setAttribute('type', 'text/javascript'),
+              n.body.appendChild(c);
+          }),
+          n.head.appendChild(t);
+      }
+    })(document);
+  </script>
+  <!-- 
+  <script>!function (n) { if (!window.cnx) { window.cnx = {}, window.cnx.cmd = []; var t = n.createElement('iframe'); t.src = 'javascript:false'; t.display = 'none', t.onload = function () { var n = t.contentWindow.document, c = n.createElement('script'); c.src = '//cd.connatix.com/connatix.player.js?cid=ecbe7164-e3a1-480d-a223-ae612c2f1530&pid=fac5f6b7-87ca-43b3-87ad-2258a9cafd91', c.setAttribute('async', '1'), c.setAttribute('type', 'text/javascript'), n.body.appendChild(c) }, n.head.appendChild(t) } }(document);</script>
+
+  <script
+    id="2ceb2223c2d04a3fa1351111d4dfae12">(new Image()).src = 'https://capi.connatix.com/tr/si?token=661f5ada-2be2-4eff-945d-d1a577ba1cd3&cid=ecbe7164-e3a1-480d-a223-ae612c2f1530'; cnx.cmd.push(function () { cnx({ playerId: "661f5ada-2be2-4eff-945d-d1a577ba1cd3" }).render("2ceb2223c2d04a3fa1351111d4dfae12"); });</script>
+
+
+    <script id="e85d5f7c85bb4807b442fef97dc5a3b6">(new Image()).src = 'https://capi.connatix.com/tr/si?token=fac5f6b7-87ca-43b3-87ad-2258a9cafd91&cid=ecbe7164-e3a1-480d-a223-ae612c2f1530';  cnx.cmd.push(function() {    cnx({      playerId: "fac5f6b7-87ca-43b3-87ad-2258a9cafd91"    }).render("e85d5f7c85bb4807b442fef97dc5a3b6");  });</script> -->
+</body>
+
+</html>

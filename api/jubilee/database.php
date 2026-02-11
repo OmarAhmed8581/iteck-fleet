@@ -1,0 +1,39 @@
+<?php
+
+	$serverName = "192.168.21.33"; 
+    $uid = "crm";   
+    $pwd = "sadoIOJDDAS03209203@$#%";  
+    $databaseName = "ERP_Tracking"; 
+    $connectionInfo = array( "UID"=>$uid,                            
+                             "PWD"=>$pwd,                            
+                             "Database"=>$databaseName); 
+
+
+    $connection_crm = sqlsrv_connect( $serverName, $connectionInfo);  
+    // var_dump($connection);
+    if( $connection_crm ) {
+     //echo "Connection established.<br />";
+	}else{
+	     echo "Connection could not be established.<br />";
+	     die( print_r( sqlsrv_errors(), true));
+	}
+
+	$serverName = "192.168.20.253"; 
+    $uid = "developer";   
+    $pwd = "tavldev123";  
+    $databaseName = "tavl2"; 
+    $connectionInfo = array( "UID"=>$uid,                            
+                             "PWD"=>$pwd,                            
+                             "Database"=>$databaseName); 
+
+
+    $connection_tavl = sqlsrv_connect( $serverName, $connectionInfo);  
+    // var_dump($connection);
+    if( $connection_tavl ) {
+     //echo "Connection established.<br />";
+	}else{
+	     echo "Connection could not be established.<br />";
+	     die( print_r( sqlsrv_errors(), true));
+	}
+
+?>

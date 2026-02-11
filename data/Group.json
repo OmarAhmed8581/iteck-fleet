@@ -1,0 +1,120 @@
+{
+    "message": "Assigned fleet details found",
+    "assignedFleetDetails": [
+        {
+            "fleetid": 1133,
+            "WebTrackId": "asd",
+            "WebTrackPassword": "asd",
+            "IsEnabled": 1,
+            "FleetTypeId": 1,
+            "GroupLimit": 3
+        },
+        {
+            "fleetid": 1135,
+            "WebTrackId": "NEWID",
+            "WebTrackPassword": "786123",
+            "IsEnabled": 1,
+            "FleetTypeId": 1,
+            "GroupLimit": 3
+        },
+        {
+            "fleetid": 1204,
+            "WebTrackId": "test999",
+            "WebTrackPassword": "test999",
+            "IsEnabled": 1,
+            "FleetTypeId": 1,
+            "GroupLimit": 0
+        }
+    ],
+    "report": [
+        {
+            "reportid": "1",
+            "reportname": "Basic Mileages Report"
+        },
+        {
+            "reportid": "2",
+            "reportname": "Consolidated Report"
+        },
+        {
+            "reportid": "3",
+            "reportname": "Continuous Driving Report"
+        },
+        {
+            "reportid": "4",
+            "reportname": "Current Fleet Report"
+        },
+        {
+            "reportid": "5",
+            "reportname": "Trip Report"
+        },
+        {
+            "reportid": "6",
+            "reportname": "Event Report"
+        },
+        {
+            "reportid": "7",
+            "reportname": "Fleet Summary Report"
+        },
+        {
+            "reportid": "8",
+            "reportname": "Geo Fence Report"
+        },
+        {
+            "reportid": "9",
+            "reportname": "Geo Fence Detail Report"
+        },
+        {
+            "reportid": "10",
+            "reportname": "Geo Fence Entry\/Exit Report"
+        },
+        {
+            "reportid": "11",
+            "reportname": "Idling Report"
+        },
+        {
+            "reportid": "12",
+            "reportname": "Journey Report"
+        },
+        {
+            "reportid": "13",
+            "reportname": "Mileages Report"
+        },
+        {
+            "reportid": "14",
+            "reportname": "Mileages Summary Report"
+        },
+        {
+            "reportid": "15",
+            "reportname": "Movement Report"
+        },
+        {
+            "reportid": "16",
+            "reportname": "OverSpeeding Report"
+        },
+        {
+            "reportid": "18",
+            "reportname": "Seat Belt Violation Report"
+        },
+        {
+            "reportid": "19",
+            "reportname": "Stop Over Report"
+        },
+        {
+            "reportid": "20",
+            "reportname": "Stop Time violation Report"
+        },
+        {
+            "reportid": "21",
+            "reportname": "Driver Score Report"
+        },
+        {
+            "reportid": "22",
+            "reportname": "Alarm Alert Report"
+        },
+        {
+            "reportid": "23",
+            "reportname": "Notification Report"
+        }
+    ],
+    "status": true
+}

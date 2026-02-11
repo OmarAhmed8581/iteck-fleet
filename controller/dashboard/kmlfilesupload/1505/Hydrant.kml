@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Hydrant</name>
+    <Style id="icon-1899-7CB342-normal">
+      <IconStyle>
+        <color>ff42b37c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1899-7CB342-highlight">
+      <IconStyle>
+        <color>ff42b37c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1899-7CB342">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-7CB342-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-7CB342-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Placemark>
+      <name>Ph-2 Hydrant-2 Ext</name>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKua9tmFeY3D0UxULb_2fqnEODKNb5QG0XsW_zTcMohq_uvN3_3Gsof2Ce7j9coFf4pF4AU-Teix8O5vIUmC5HSImFr-r5AWflrSPJdF9vQ0BjJTv5jFAHHRAUYSIxBg1Z3FCKtUIh9RaIOHezFhhL_Xypl9C7xRLmAi6ZD4HSLbVeBnyjjVEPQKrtHRCQxg882HE8kfPxU0uLGkJgqKV7WtaxSmS0kdSh1Q8Dt3Mnb6n-w1Kz7XnIlg9jQ?authuser=0&fife=s16383" height="200" width="auto" /><br><br>Location: 15th Comm st, Ph-ext<br>Capacity: 250000 gln<br>Bowser Supply area: Ph-1, 2,2ext, 4, & 7.]]></description>
+      <styleUrl>#icon-1899-7CB342</styleUrl>
+      <ExtendedData>
+        <Data name="gx_media_links">
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKua9tmFeY3D0UxULb_2fqnEODKNb5QG0XsW_zTcMohq_uvN3_3Gsof2Ce7j9coFf4pF4AU-Teix8O5vIUmC5HSImFr-r5AWflrSPJdF9vQ0BjJTv5jFAHHRAUYSIxBg1Z3FCKtUIh9RaIOHezFhhL_Xypl9C7xRLmAi6ZD4HSLbVeBnyjjVEPQKrtHRCQxg882HE8kfPxU0uLGkJgqKV7WtaxSmS0kdSh1Q8Dt3Mnb6n-w1Kz7XnIlg9jQ?authuser=0&fife=s16383]]></value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          67.069367,24.833407,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>WW-5 Hydrant</name>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKsn1l_x2M-AbCzdcUVHYQ0GKIaT_k1atURKJldHGF8spnMRawIO8HHx61Cexdp6Y6roMCUZ3nyyozU0tFig3ZyNW7Jqvb9Dp0ymGD0Czh0w8NhmZecdDb-AYijqlSkkAyCtwcJAJsjJf8pd7qcCUhsIP6Ia3DudPNCy8oQYfEzCFbQ0LEd28mfUWUeoSRxADod4Kshl6vLQdCSqwsG72T_UHOtt5b5vn4fdBVTQE0DslhNLUZS7GuzaDAs?authuser=0&fife=s16383" height="200" width="auto" /><br><br>Location: Kh-e-Ittehad, Ph-6<br>Bowser Supply area: Ph-5, 5,5ext, 6, 7, 7 ext & 8]]></description>
+      <styleUrl>#icon-1899-7CB342</styleUrl>
+      <ExtendedData>
+        <Data name="gx_media_links">
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKsn1l_x2M-AbCzdcUVHYQ0GKIaT_k1atURKJldHGF8spnMRawIO8HHx61Cexdp6Y6roMCUZ3nyyozU0tFig3ZyNW7Jqvb9Dp0ymGD0Czh0w8NhmZecdDb-AYijqlSkkAyCtwcJAJsjJf8pd7qcCUhsIP6Ia3DudPNCy8oQYfEzCFbQ0LEd28mfUWUeoSRxADod4Kshl6vLQdCSqwsG72T_UHOtt5b5vn4fdBVTQE0DslhNLUZS7GuzaDAs?authuser=0&fife=s16383]]></value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          67.06848,24.793598,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Hydrant Zamzama</name>
+      <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKthSnCFAaF4XirWqCXr5F1goV1fnq6B_BKBAyBemQMsBQLKzb7-enRJXpNbSiWObWzbAHH2HDgaRDHom8_XfWMDANJKcObpoukwACE5V-zAHb3YP6zwE8czoVTe1aY1i1l6tNcjdiCIyyayK25G62bQ40rQgwU9DNxEYgLmX4lm1Kn3O9VIdjWXFwf57coVGoA3TSbHbU_RSDQzF6L2z0pnIhPTseBwkENpanTYZemm23H6pEUgOwEarpQ?authuser=0&fife=s16383" height="200" width="auto" /><br><br>Location: 11th Zamzama Comm St, Ph-5<br>Not functional]]></description>
+      <styleUrl>#icon-1899-7CB342</styleUrl>
+      <ExtendedData>
+        <Data name="gx_media_links">
+          <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKthSnCFAaF4XirWqCXr5F1goV1fnq6B_BKBAyBemQMsBQLKzb7-enRJXpNbSiWObWzbAHH2HDgaRDHom8_XfWMDANJKcObpoukwACE5V-zAHb3YP6zwE8czoVTe1aY1i1l6tNcjdiCIyyayK25G62bQ40rQgwU9DNxEYgLmX4lm1Kn3O9VIdjWXFwf57coVGoA3TSbHbU_RSDQzF6L2z0pnIhPTseBwkENpanTYZemm23H6pEUgOwEarpQ?authuser=0&fife=s16383]]></value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>
+          67.0363624,24.8153447,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Dehli Colony Hydrant</name>
+      <description><![CDATA[Location: Choudary khaliq uz zaman Road.<br>Bowser Supply Katachi Abbadies]]></description>
+      <styleUrl>#icon-1899-7CB342</styleUrl>
+      <Point>
+        <coordinates>
+          67.040073,24.830939,0
+        </coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

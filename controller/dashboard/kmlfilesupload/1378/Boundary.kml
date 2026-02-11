@@ -1,0 +1,2959 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Boundary Pillars 03.06.2025.kml</name>
+	<Style id="icon-1899-E65100-labelson-nodesc">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc0">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc1">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc2">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc3">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc4">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc5">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc6">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc10</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc180</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc7">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc8">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc9">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc10">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc11">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc142</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc144</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc12">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc135</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc105</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc13">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc14">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc15">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc95</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc98</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc16">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc17">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc18">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc19">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc20">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc21">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc134</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc31</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc22">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc83</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc65</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc23">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc187</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc167</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc24">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc97</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc149</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc25">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc160</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc50</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc26">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc94</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc108</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc27">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc186">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc161</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc19</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc28">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc184</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc148</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc29">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc30">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc150</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc139</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc31">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc32">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc33">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc73</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc69</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc34">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc35">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc36">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc37">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc38">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc41</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc72</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc39">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc40">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc140</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc85</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc41">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc42">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc127</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc147</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc43">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc44">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc45">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc46">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc47">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc48">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc16</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc3</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc49">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc50">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc51">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc52">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc53">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc13</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc171</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc54">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc187">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc55">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc43</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc158</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc56">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc57">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc91</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc74</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc58">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc121</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc100</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc59">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc60">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc61">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc35</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc17</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc62">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc63">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc177</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc52</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc64">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc112</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc119</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc65">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc66">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc122</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc129</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc67">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc109</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc78</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc68">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc69">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc70">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc101</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc138</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc71">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc72">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc73">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc74">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc75">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc143</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc146</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc76">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc165</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc176</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc77">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc78">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc79">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc7</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc132</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc80">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc113</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc116</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc81">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc128</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc131</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc82">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc4</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc8</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc83">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc84">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc85">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc86">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc87">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc183</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc5</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc88">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc18</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc20</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc89">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc169</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc1</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc90">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc168</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc155</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc91">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc92">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc93">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc37</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc49</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc94">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc95">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc96">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc34</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc54</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc97">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc98">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc99">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc181</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc14</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc100">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc101">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc102">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc103">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc104">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc105">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc106">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc130</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc29</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc107">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc108">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc109">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc110">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc111">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc114</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc9</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc112">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc113">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc114">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc115">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc116">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc117">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc62</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc59</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc118">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc159</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc119">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc120">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc154</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc92</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc121">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc122">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc123">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc2</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc0</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc124">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc125">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc84</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc86</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc126">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc44</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc60</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc127">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc128">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc129">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc130">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc131">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc132">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc133">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc175</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc170</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc134">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc135">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc136">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc178</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc27</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc137">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc145</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc151</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc138">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc139">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc140">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc141">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc124</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc174</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc142">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc143">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc144">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc145">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc146">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc147">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc148">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc149">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc150">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc151">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc152">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc47</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc68</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc153">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc46</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc36</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc154">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc155">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc156">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc32</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc166</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc157">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc158">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc159">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc160">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc161">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc162">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc110</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc39</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc163">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc107</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc104</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc164">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc102</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc103</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc165">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc166">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc167">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc168">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc169">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc170">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc171">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc172">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc173</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc157</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc173">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc174">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc175">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc176">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc177">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc178">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc179">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc115</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc56</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc180">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc181">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc182">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc71</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc77</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="icon-1899-E65100-labelson-nodesc183">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="icon-1899-E65100-labelson-nodesc184">
+		<IconStyle>
+			<Icon>
+				<href>https://www.google.com/maps/d/kml?mid=1Zz_NOr3UFNnQlYJLQep6zPv_ro6Pkow/images/icon-1.png</href>
+			</Icon>
+			<hotSpot x="32" y="64" xunits="pixels" yunits="insetPixels"/>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<h3>$[name]</h3>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="icon-1899-E65100-labelson-nodesc185">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc45</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc51</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="msn_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_ylw-pushpin</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_ylw-pushpin</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sh_ylw-pushpin">
+		<BalloonStyle>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff00eaff</color>
+			<width>6.9015</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>4d00eaff</color>
+			<fill>0</fill>
+		</PolyStyle>
+	</Style>
+	<Style id="sn_ylw-pushpin">
+		<BalloonStyle>
+		</BalloonStyle>
+		<LineStyle>
+			<color>ff00eaff</color>
+			<width>4.601</width>
+		</LineStyle>
+		<PolyStyle>
+			<color>4d00eaff</color>
+			<fill>0</fill>
+		</PolyStyle>
+	</Style>
+	<Folder>
+		<name>Boundary Pillars</name>
+		<Folder>
+			<name>CBC Boundary Line (2023)</name>
+			<Placemark>
+				<name>Line</name>
+				<styleUrl>#msn_ylw-pushpin</styleUrl>
+				<Polygon>
+					<outerBoundaryIs>
+						<LinearRing>
+							<tessellate>1</tessellate>
+							<coordinates>
+								67.0395724,24.8427667,0 67.03983500679165,24.8422935946281,0 67.03978801713544,24.84194326943287,0 67.03952142448638,24.84142937383335,0 67.0394968824465,24.84038602039383,0 67.03919745705005,24.83848367430614,0 67.03915254635787,24.83814778673957,0 67.03925465228623,24.83795536022614,0 67.0390900091458,24.83799873950914,0 67.03822934756279,24.83807642030348,0 67.03796898592191,24.83627678628079,0 67.03788074006178,24.83597775096252,0 67.03773706245063,24.83564581878127,0 67.03743735035987,24.83533972746298,0 67.03425189039366,24.83399636663423,0 67.03401100812597,24.8337739136214,0 67.0349035,24.8279487,0 67.0351955,24.8270437,0 67.0354715,24.8248767,0 67.0354055,24.8240847,0 67.0351895,24.8233427,0 67.03451355262162,24.82139607140334,0 67.0346685880329,24.82122289654233,0 67.03476107694404,24.82102907360008,0 67.03470784835102,24.82067833377225,0 67.034734035209,24.82053947382539,0 67.03430751389351,24.82052096258897,0 67.03424278551172,24.82049399643491,0 67.03421360682906,24.8203188121253,0 67.03404528123077,24.81914872373078,0 67.03375250000001,24.8169567,0 67.03358083072901,24.81628810830132,0 67.03410047925196,24.81612745637783,0 67.03545469092796,24.81591937641436,0 67.03533870736297,24.81531360253361,0 67.03504615006186,24.8152138860994,0 67.03581448330054,24.8139490744447,0 67.03576015681863,24.81386561057588,0 67.03565742984919,24.81380807158772,0 67.03544377774209,24.81384378189241,0 67.03580340000001,24.8129117,0 67.03592740703336,24.81262678576918,0 67.03562540402179,24.81189593562836,0 67.03588739999999,24.8117627,0 67.03691243427245,24.81132202560882,0 67.03568529682374,24.80902618279259,0 67.03550677372496,24.80874107589199,0 67.03549607659184,24.80850100877435,0 67.03047774275807,24.80009375032527,0 67.04121703116725,24.79272029547618,0 67.04705918111482,24.78642330004151,0 67.0541245,24.7777787,0 67.05932950088349,24.77151288904416,0 67.0730995,24.7548657,0 67.0800225,24.75070669999999,0 67.0880835,24.7508417,0 67.1043585,24.7610307,0 67.10624377948288,24.80718187186152,0 67.10636826554831,24.80749753127545,0 67.10404654972376,24.81675977030937,0 67.10314775332937,24.82046093513242,0 67.07936503869266,24.83105575498429,0 67.07124250219051,24.83559819846059,0 67.07341317726522,24.83812058288681,0 67.07278256817278,24.83932732202139,0 67.07233980767403,24.84062982134897,0 67.07224669790698,24.84060586887873,0 67.07220397683437,24.84078647788415,0 67.07225849002516,24.84107071869287,0 67.07234657911722,24.84134660308428,0 67.0726744525078,24.84200995527242,0 67.07000576660272,24.84355652379368,0 67.06921550493523,24.84404508004656,0 67.06903477535297,24.8440799652895,0 67.06861911813314,24.84426840487552,0 67.06818551686197,24.8445438744831,0 67.06824390464901,24.84481504346211,0 67.06676962989982,24.84524217281804,0 67.0661977693165,24.848550170385,0 67.06227370782247,24.84860485324507,0 67.06215846306512,24.84848722462468,0 67.06210682966322,24.8484200922149,0 67.06102547371248,24.84729487971963,0 67.05775277424945,24.84765834130305,0 67.05760563754285,24.84819057745652,0 67.0563843351659,24.84961229423514,0 67.05949023826393,24.85119702714008,0 67.06041141320578,24.85077763309284,0 67.06135782867349,24.85123170024611,0 67.06077864656264,24.85352784502476,0 67.0605035,24.8538877,0 67.0395724,24.8427667,0 
+							</coordinates>
+						</LinearRing>
+					</outerBoundaryIs>
+				</Polygon>
+			</Placemark>
+		</Folder>
+		<Placemark>
+			<name>BP#1</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.039571,24.842763,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#2</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc28</styleUrl>
+			<Point>
+				<coordinates>67.03982988457662,24.84229056527753,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#3</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc64</styleUrl>
+			<Point>
+				<coordinates>67.03978221080179,24.84194255265627,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#4</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc30</styleUrl>
+			<Point>
+				<coordinates>67.03951798356252,24.84142467536473,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#5</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc96</styleUrl>
+			<Point>
+				<coordinates>67.03949875460397,24.84039324473023,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#6</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc76</styleUrl>
+			<Point>
+				<coordinates>67.03919560834156,24.8384663679582,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#7</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc87</styleUrl>
+			<Point>
+				<coordinates>67.03914963822079,24.83814912477218,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#8</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc25</styleUrl>
+			<Point>
+				<coordinates>67.03924639551587,24.83796061738958,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#9</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc93</styleUrl>
+			<Point>
+				<coordinates>67.03909288405472,24.83799742873636,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#10</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc156</styleUrl>
+			<Point>
+				<coordinates>67.03822864769748,24.83807029234163,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#11</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc81</styleUrl>
+			<Point>
+				<coordinates>67.03796479655963,24.8362761296554,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#12</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc23</styleUrl>
+			<Point>
+				<coordinates>67.03743683744474,24.83534508469332,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#12-A</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc111</styleUrl>
+			<Point>
+				<coordinates>67.03424848349687,24.83399431320456,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#12-B</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc40</styleUrl>
+			<Point>
+				<coordinates>67.03400903485971,24.83377658758858,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#13</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.034902,24.827945,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#14</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.035194,24.82704,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#15</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.03547,24.824873,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#16</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.035404,24.824081,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#17</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.03518800000001,24.823339,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#18</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc88</styleUrl>
+			<Point>
+				<coordinates>67.0345170064662,24.82139637838408,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#19</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc70</styleUrl>
+			<Point>
+				<coordinates>67.03466715126895,24.82122151064108,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#20</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc21</styleUrl>
+			<Point>
+				<coordinates>67.03476002832436,24.82102999700406,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#21</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc172</styleUrl>
+			<Point>
+				<coordinates>67.0347048635206,24.82067746104651,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#22</name>
+			<LookAt>
+				<longitude>67.03490989092897</longitude>
+				<latitude>24.82060608446569</latitude>
+				<altitude>0</altitude>
+				<heading>44.1343891099247</heading>
+				<tilt>30.00093121775541</tilt>
+				<range>207.2748988604699</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc182</styleUrl>
+			<Point>
+				<coordinates>67.03473294573517,24.82053841485365,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#23</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc33</styleUrl>
+			<Point>
+				<coordinates>67.03430505406058,24.82052202157629,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#24</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc133</styleUrl>
+			<Point>
+				<coordinates>67.03424164310678,24.82049291107657,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#25</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc58</styleUrl>
+			<Point>
+				<coordinates>67.03404027185985,24.81914550375448,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#26</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc63</styleUrl>
+			<Point>
+				<coordinates>67.03377038634477,24.81706375691776,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#27</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc67</styleUrl>
+			<Point>
+				<coordinates>67.03357869769157,24.81628998677004,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#28</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc118</styleUrl>
+			<Point>
+				<coordinates>67.034108148652,24.81612070245819,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#29</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc90</styleUrl>
+			<Point>
+				<coordinates>67.03545160318657,24.81591691031917,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#30</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc82</styleUrl>
+			<Point>
+				<coordinates>67.03533315223724,24.81531089369192,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#31</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc53</styleUrl>
+			<Point>
+				<coordinates>67.03504615006186,24.8152138860994,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#32</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.03581200000001,24.813944,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#33</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc123</styleUrl>
+			<Point>
+				<coordinates>67.03565799340932,24.81381451215642,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#34</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc66</styleUrl>
+			<Point>
+				<coordinates>67.03544377774209,24.81384378189241,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#35</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.035802,24.812908,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#36</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc89</styleUrl>
+			<Point>
+				<coordinates>67.03593450533532,24.81262127120459,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#37</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc38</styleUrl>
+			<Point>
+				<coordinates>67.03562904234526,24.81189887723339,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#38</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.035886,24.811759,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#39</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc15</styleUrl>
+			<Point>
+				<coordinates>67.03690938497743,24.81132947369213,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#40</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc99</styleUrl>
+			<Point>
+				<coordinates>67.03550198741193,24.80874274536836,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#41</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc163</styleUrl>
+			<Point>
+				<coordinates>67.03549518526137,24.808498205979,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#41-A</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.030496,24.800118,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#42</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc126</styleUrl>
+			<Point>
+				<coordinates>67.04121689616632,24.79271182151729,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#42-A</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc26</styleUrl>
+			<Point>
+				<coordinates>67.04705630733804,24.78641764451466,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#43</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.054123,24.777775,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#44</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc79</styleUrl>
+			<Point>
+				<coordinates>67.05941173334494,24.77144681002967,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#44-A</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.073098,24.754862,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#45</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.080021,24.750703,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#45-A</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.088082,24.75083800000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#46</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.10435699999999,24.761027,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#46-A</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.106241,24.807163,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#47</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc120</styleUrl>
+			<Point>
+				<coordinates>67.10403852891857,24.81675775991506,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#47-A</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc80</styleUrl>
+			<Point>
+				<coordinates>67.10314663062344,24.82045448274713,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#48</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc57</styleUrl>
+			<Point>
+				<coordinates>67.07937118517094,24.83107664328391,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#48-A</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc48</styleUrl>
+			<Point>
+				<coordinates>67.07124020269245,24.83559652461416,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#49</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc141</styleUrl>
+			<Point>
+				<coordinates>67.07341369965258,24.83812341301673,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#50</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc12</styleUrl>
+			<Point>
+				<coordinates>67.07278073225677,24.83932938436411,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#51</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc61</styleUrl>
+			<Point>
+				<coordinates>67.07224551587949,24.84061116382276,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#52</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc137</styleUrl>
+			<Point>
+				<coordinates>67.07267771698069,24.8420202105688,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#53</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc24</styleUrl>
+			<Point>
+				<coordinates>67.06921550493523,24.84404508004656,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#53-A</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc6</styleUrl>
+			<Point>
+				<coordinates>67.06903612291072,24.84407845144126,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#53-B</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc162</styleUrl>
+			<Point>
+				<coordinates>67.06861805817877,24.84427265694998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#54</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc106</styleUrl>
+			<Point>
+				<coordinates>67.06818398219599,24.84454094146965,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#54-A</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc186</styleUrl>
+			<Point>
+				<coordinates>67.0682395568377,24.84480957263536,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#54-B</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc42</styleUrl>
+			<Point>
+				<coordinates>67.06677103771129,24.84524059127036,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#55</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc125</styleUrl>
+			<Point>
+				<coordinates>67.06619624494813,24.84854624870025,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#55-A</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc185</styleUrl>
+			<Point>
+				<coordinates>67.06227370782247,24.84860485324507,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#56</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc117</styleUrl>
+			<Point>
+				<coordinates>67.06215414861639,24.84848730947518,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#56-A</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc22</styleUrl>
+			<Point>
+				<coordinates>67.06210716132919,24.84841205142952,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#57</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc55</styleUrl>
+			<Point>
+				<coordinates>67.06102547371248,24.84729487971963,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#57-A</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc152</styleUrl>
+			<Point>
+				<coordinates>67.05775197351477,24.84765177522324,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#58</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc136</styleUrl>
+			<Point>
+				<coordinates>67.05760252737797,24.84818980348618,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#58-A</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc179</styleUrl>
+			<Point>
+				<coordinates>67.05638413622172,24.84960769465701,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#59</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc164</styleUrl>
+			<Point>
+				<coordinates>67.05948785830005,24.8511952121014,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#60</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc11</styleUrl>
+			<Point>
+				<coordinates>67.06040598579575,24.85078022497584,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#61</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc153</styleUrl>
+			<Point>
+				<coordinates>67.06135052032225,24.8512302431915,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#62</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc75</styleUrl>
+			<Point>
+				<coordinates>67.06077274274283,24.85352827221411,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>BP#63</name>
+			<styleUrl>#icon-1899-E65100-labelson-nodesc</styleUrl>
+			<Point>
+				<coordinates>67.060502,24.853884,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>S.No.7</name>
+			<description>Al Habib Restaurant Do Darya</description>
+			<styleUrl>#poly-E65100-1200-76</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.08920929999999,24.7523542,0 67.08929639999999,24.75227870000001,0 67.0896719,24.752644,0 67.0895553,24.7527037,0 67.08920929999999,24.7523542,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark>
+			<name>S.NO.43</name>
+			<description>Sajjad Restaurant Ph-VIII DHA</description>
+			<styleUrl>#poly-E65100-1200-76</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.08992000000001,24.7530764,0 67.0901078,24.7529534,0 67.09048730000001,24.7535149,0 67.09030490000001,24.753605,0 67.08992000000001,24.7530764,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark>
+			<name>S.No.11</name>
+			<description>Kababjees Restaurant Do Darya Ph-VIII DHA</description>
+			<styleUrl>#poly-E65100-1200-76</styleUrl>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.0952674,24.756924,0 67.0956671,24.7565684,0 67.09594869999999,24.7568594,0 67.0955517,24.7572004,0 67.0952674,24.756924,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark>
+			<name>s.no 248</name>
+			<description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKvxYQLuyZa_PgkHlbATIZ3Xc1O-KvY6uLSpSLf7aQIMhvCt85lqlHCUyBAbDTOeySQ1shvQJNdG0CIOT7oglnEeCxEkn3KaKOn_PtBXWiyPnXH0_Kj_EpreAYvk6qLj1Hn48s_G_MFz6G8xrRkAKASAy0DZNfj8uuRJQ0q-mxp1dllCePkLEkNWaNA0bX5e2v4jfnKqmwafaPmm6UJYx6MHFi6Fq3xvhatpYyUhXzKI77nAObM4FGxnyJc?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+			<styleUrl>#poly-E65100-1200-76</styleUrl>
+			<ExtendedData>
+				<Data name="gx_media_links">
+					<value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKvxYQLuyZa_PgkHlbATIZ3Xc1O-KvY6uLSpSLf7aQIMhvCt85lqlHCUyBAbDTOeySQ1shvQJNdG0CIOT7oglnEeCxEkn3KaKOn_PtBXWiyPnXH0_Kj_EpreAYvk6qLj1Hn48s_G_MFz6G8xrRkAKASAy0DZNfj8uuRJQ0q-mxp1dllCePkLEkNWaNA0bX5e2v4jfnKqmwafaPmm6UJYx6MHFi6Fq3xvhatpYyUhXzKI77nAObM4FGxnyJc?fife=s16383</value>
+				</Data>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.0577152,24.828311,0 67.0576267,24.828569,0 67.0569038,24.8283378,0 67.0569307,24.8282209,0 67.0577152,24.828311,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark>
+			<name>s.no 128</name>
+			<description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKvUsTkyqEYfiIMc6y0WHwcNBHgt1Yy6dEym9r2i7DQg2uN-e7qKseEORiN7NEpL7tB_uTxbd0YpDro-eOyh2nG3hBM5yylxeVRkoUDFEw0S60ZZD4cyfvyEExldH-poGRUyouDQmelvT1RVliRMIzgdPH7t6Qbg-CuT_ZXqnxx3GQoRFdSO94aBr4BoN-uAPVUaeY44EykBC7j8K_dT_ZpKuWAeOTwIRzmNJ2dDg86lBy9Vp52yULqLgv0?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+			<styleUrl>#poly-E65100-1200-76</styleUrl>
+			<ExtendedData>
+				<Data name="gx_media_links">
+					<value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKvUsTkyqEYfiIMc6y0WHwcNBHgt1Yy6dEym9r2i7DQg2uN-e7qKseEORiN7NEpL7tB_uTxbd0YpDro-eOyh2nG3hBM5yylxeVRkoUDFEw0S60ZZD4cyfvyEExldH-poGRUyouDQmelvT1RVliRMIzgdPH7t6Qbg-CuT_ZXqnxx3GQoRFdSO94aBr4BoN-uAPVUaeY44EykBC7j8K_dT_ZpKuWAeOTwIRzmNJ2dDg86lBy9Vp52yULqLgv0?fife=s16383</value>
+				</Data>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.0605298,24.8310857,0 67.0605355,24.8310871,0 67.0604993,24.8312039,0 67.06069239999999,24.8312392,0 67.0605918,24.8315338,0 67.0600152,24.8314315,0 67.0601144,24.831098,0 67.0599387,24.8310566,0 67.0599883,24.8308716,0 67.0600058,24.83081079999999,0 67.0605851,24.8309374,0 67.0605298,24.8310857,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+				<innerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.0605288,24.8310883,0 67.06047649999999,24.8310725,0 67.0605298,24.8310857,0 67.0605288,24.8310883,0 
+						</coordinates>
+					</LinearRing>
+				</innerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark>
+			<name>s.no 182</name>
+			<description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKtlxtlvmgXZ7t-suL7g7agVM-NuTGDRJObGSBgJI0EIzUVywPRDCxtYeWtV8pmm1f5_349ySc6WicDynxD2GyNRkKQJPu74jTnDqM3tesyLNsQY1eOVFXyvt7kcaBrukhJbWeAtV1x49b1I2-E_WFXEWtMrkYyYMIHy-MAQXwu9FE-8Lrt02aGJNhLScyHIIERc32xluJGitb_vTBQ5iCjE2uwMaKfmDyUk4FguoqxPRr58P2Iu26wgG8Q?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+			<styleUrl>#poly-E65100-1200-76</styleUrl>
+			<ExtendedData>
+				<Data name="gx_media_links">
+					<value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKtlxtlvmgXZ7t-suL7g7agVM-NuTGDRJObGSBgJI0EIzUVywPRDCxtYeWtV8pmm1f5_349ySc6WicDynxD2GyNRkKQJPu74jTnDqM3tesyLNsQY1eOVFXyvt7kcaBrukhJbWeAtV1x49b1I2-E_WFXEWtMrkYyYMIHy-MAQXwu9FE-8Lrt02aGJNhLScyHIIERc32xluJGitb_vTBQ5iCjE2uwMaKfmDyUk4FguoqxPRr58P2Iu26wgG8Q?fife=s16383</value>
+				</Data>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.06596089999999,24.8303858,0 67.0659971,24.8303347,0 67.0662787,24.8303956,0 67.06626129999999,24.8304248,0 67.06618349999999,24.8305282,0 67.06596089999999,24.8303858,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark>
+			<name>s.no 181</name>
+			<description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKtUgS_3sIOzjjrFSUzdDjGdrrxdBAWTkaxBxpbKaeD6bZYPPSd_78zV2hD6V4v5V5gkOpOiWFKjFfkjFQfJC_P6S1ApsHlaOIcNMmu1gJAxwUfksD_QqMXt_aaExLx48KcyT7iDwjfZpPRKlTu0-R1gANM6elcR28NG7i0OmCQ5ffmJMZ5t4J-Ane3z2QnRkrPd0SU7yzcMQDFR87rdH0d8AebcffJ9fby7bngIktAbEH8BxAKMBgSo63E?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+			<styleUrl>#poly-E65100-1200-76</styleUrl>
+			<ExtendedData>
+				<Data name="gx_media_links">
+					<value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKtUgS_3sIOzjjrFSUzdDjGdrrxdBAWTkaxBxpbKaeD6bZYPPSd_78zV2hD6V4v5V5gkOpOiWFKjFfkjFQfJC_P6S1ApsHlaOIcNMmu1gJAxwUfksD_QqMXt_aaExLx48KcyT7iDwjfZpPRKlTu0-R1gANM6elcR28NG7i0OmCQ5ffmJMZ5t4J-Ane3z2QnRkrPd0SU7yzcMQDFR87rdH0d8AebcffJ9fby7bngIktAbEH8BxAKMBgSo63E?fife=s16383</value>
+				</Data>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.0605553,24.8315262,0 67.0600152,24.8314315,0 67.0601144,24.831098,0 67.0599156,24.8310612,0 67.0599814,24.83081049999999,0 67.0605755,24.8309712,0 67.0604883,24.8312742,0 67.06063039999999,24.831301,0 67.0606224,24.8313314,0 67.0605929,24.8313229,0 67.0605607,24.8314276,0 67.06059019999999,24.8314361,0 67.0605553,24.8315262,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark>
+			<name>s.no 179</name>
+			<description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKuMjw3O0ZkXMc6w7DcCsWKI2K4NE_EGxrykx48Niz2U5RRuXX0MaI0_9voGKcXx-YBljmnGphwqs5LAYkFIBdpIq3QwRQllmJMxa76vgBYSwtxtXhKFunlPV9d2QaTa6dU4MEsGs8xzSllmi13I5cLhEL0HO7RghDafORXK3hj8UhTgT4hK7SO5HlZ0dmPJpORJQTlfARGw19Zep0SHN2rj07hGz1NYfAb8AGbGqCxjmSRlZYVZOB01A6s?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+			<styleUrl>#poly-E65100-1200-76</styleUrl>
+			<ExtendedData>
+				<Data name="gx_media_links">
+					<value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKuMjw3O0ZkXMc6w7DcCsWKI2K4NE_EGxrykx48Niz2U5RRuXX0MaI0_9voGKcXx-YBljmnGphwqs5LAYkFIBdpIq3QwRQllmJMxa76vgBYSwtxtXhKFunlPV9d2QaTa6dU4MEsGs8xzSllmi13I5cLhEL0HO7RghDafORXK3hj8UhTgT4hK7SO5HlZ0dmPJpORJQTlfARGw19Zep0SHN2rj07hGz1NYfAb8AGbGqCxjmSRlZYVZOB01A6s?fife=s16383</value>
+				</Data>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.0611567,24.8290755,0 67.06120490000001,24.8287956,0 67.0614088,24.8288248,0 67.0614678,24.8288918,0 67.06150940000001,24.8288698,0 67.0615375,24.8289051,0 67.0614933,24.8289295,0 67.0615416,24.828994,0 67.0613659,24.8291096,0 67.0611567,24.8290755,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark>
+			<name>s.no 114</name>
+			<description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKu2wdq6PIpPAYOP5GBM3M3qRAzEVZ-D3lqn61GRY2O_NwxvGma0BY-5C8bGXeyhTLRn3dDm9qlHyef_iZc9ygzxgulpmUifQapXHJnDesybOsLz2GysEMg84mEtA3cbZkGtaBd8CI2_okKIW58UsHfpqWMDki4PsziYH-rNvZ7xHmZHCItQV_jqkfLCcRzDc2bKnRk8vrpfQCUI-dGjT-eHbsS86JfY1SQ8Zvgnplpbo2aulKUpXuldbw0?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+			<styleUrl>#poly-E65100-1200-76</styleUrl>
+			<ExtendedData>
+				<Data name="gx_media_links">
+					<value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKu2wdq6PIpPAYOP5GBM3M3qRAzEVZ-D3lqn61GRY2O_NwxvGma0BY-5C8bGXeyhTLRn3dDm9qlHyef_iZc9ygzxgulpmUifQapXHJnDesybOsLz2GysEMg84mEtA3cbZkGtaBd8CI2_okKIW58UsHfpqWMDki4PsziYH-rNvZ7xHmZHCItQV_jqkfLCcRzDc2bKnRk8vrpfQCUI-dGjT-eHbsS86JfY1SQ8Zvgnplpbo2aulKUpXuldbw0?fife=s16383</value>
+				</Data>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.0693472,24.8357143,0 67.069205,24.8354855,0 67.0693297,24.8354174,0 67.0693753,24.8354782,0 67.0694692,24.8356547,0 67.0693472,24.8357143,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark>
+			<name>s.no 193</name>
+			<description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKsGOlIm4EYqC4lLmtJqpUYFTDwTiGi37Go4HNbAqnnK55jTmrNDgIt-8qdT0jI5Fv3_9CdDNbsbCJhVH2rxBgvpGVT2zGT_5vXtQdvWEpzDHbedb2fWT1FwnxoBQjesA59tjG8g-Wapu_pcHxcMBACag-HNgR0OSxXhhan15fO4Up5QTF7IlzqTSK6fg89QrPMhciR0COLxn2W0lA16W3ubR_HiSkzAml2QSRaBqfyw8RIWzTTjcA-S5d8?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+			<styleUrl>#poly-E65100-1200-76</styleUrl>
+			<ExtendedData>
+				<Data name="gx_media_links">
+					<value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKsGOlIm4EYqC4lLmtJqpUYFTDwTiGi37Go4HNbAqnnK55jTmrNDgIt-8qdT0jI5Fv3_9CdDNbsbCJhVH2rxBgvpGVT2zGT_5vXtQdvWEpzDHbedb2fWT1FwnxoBQjesA59tjG8g-Wapu_pcHxcMBACag-HNgR0OSxXhhan15fO4Up5QTF7IlzqTSK6fg89QrPMhciR0COLxn2W0lA16W3ubR_HiSkzAml2QSRaBqfyw8RIWzTTjcA-S5d8?fife=s16383</value>
+				</Data>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.05751170000001,24.8354397,0 67.0574902,24.8356539,0 67.0573346,24.8356344,0 67.0573722,24.8356393,0 67.0573091,24.8359058,0 67.05731590000001,24.8360409,0 67.05722729999999,24.8360921,0 67.0571911,24.8362977,0 67.056935,24.8362953,0 67.0567928,24.8362527,0 67.0564777,24.8361529,0 67.05655539999999,24.8357927,0 67.0567083,24.8358219,0 67.05655950000001,24.8357927,0 67.0565622,24.835744,0 67.0562161,24.8356941,0 67.0563516,24.8349322,0 67.0575707,24.8351573,0 67.05751170000001,24.8354397,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark>
+			<name>s.no 161</name>
+			<description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKsPRV-n4belyL2Zua81gITFKhDnnBdhU3f2nxJqIlS9zi0dtkrY9-0mcIf6S8Q9p2mKVFTCVV-Yd5WGUgyCHbnoj-U58mOQdbMuFB4Tnld79xjYeCVF0kwrOssypxTVAUMnNH-EBXRbkxphwCHbUDjqXFkBQc14JZxc59Lp4czuYWEhd6DAyptFCWQWSqU9jPC4Pwv3Bye2Jp6x7KwlUFPSPgl6Mw-d3VebI5HrniQ1uKB0wq_BNt1matI?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+			<styleUrl>#poly-E65100-1200-76</styleUrl>
+			<ExtendedData>
+				<Data name="gx_media_links">
+					<value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKsPRV-n4belyL2Zua81gITFKhDnnBdhU3f2nxJqIlS9zi0dtkrY9-0mcIf6S8Q9p2mKVFTCVV-Yd5WGUgyCHbnoj-U58mOQdbMuFB4Tnld79xjYeCVF0kwrOssypxTVAUMnNH-EBXRbkxphwCHbUDjqXFkBQc14JZxc59Lp4czuYWEhd6DAyptFCWQWSqU9jPC4Pwv3Bye2Jp6x7KwlUFPSPgl6Mw-d3VebI5HrniQ1uKB0wq_BNt1matI?fife=s16383</value>
+				</Data>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.0599907,24.8371194,0 67.0601034,24.837005,0 67.0603917,24.8372606,0 67.0602925,24.8373665,0 67.0602214,24.8373178,0 67.0601932,24.8373409,0 67.06010740000001,24.8372667,0 67.0601356,24.8372399,0 67.0599907,24.8371194,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark>
+			<name>s.no 123</name>
+			<description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKsbEkAYTNvFJZdbZpFUMZ-l2H7OsfpsLWYey67pJKzVfLXkg7iZNpZ14xa29yeSB-n_lEBneSpB3RXSZ8BboY1j_A-7N6AXh_-8VYzXXbpO4lJEoQOgqFXJg0gCk3BS2cjrELectCbzzMXjIPhOE3w1CCR42irwNDplfnePd2aNr2H1ZOnOP0coSoS_1C6Cv9f7KiXX4hrrQLyKb_6vvMV6F04zgbuEcGFpfNTekkHFZqQIVEZdbqjpZEs?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+			<styleUrl>#poly-E65100-1200-76</styleUrl>
+			<ExtendedData>
+				<Data name="gx_media_links">
+					<value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKsbEkAYTNvFJZdbZpFUMZ-l2H7OsfpsLWYey67pJKzVfLXkg7iZNpZ14xa29yeSB-n_lEBneSpB3RXSZ8BboY1j_A-7N6AXh_-8VYzXXbpO4lJEoQOgqFXJg0gCk3BS2cjrELectCbzzMXjIPhOE3w1CCR42irwNDplfnePd2aNr2H1ZOnOP0coSoS_1C6Cv9f7KiXX4hrrQLyKb_6vvMV6F04zgbuEcGFpfNTekkHFZqQIVEZdbqjpZEs?fife=s16383</value>
+				</Data>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.0522631,24.8295748,0 67.05228990000001,24.8294872,0 67.0525742,24.8295529,0 67.0525528,24.8296381,0 67.0522631,24.8295748,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark>
+			<name>s.no 184</name>
+			<description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKv-VA4RNml-UOI4p7hzeW1fRr8mONfjD0LhBKYMJOG0wR2NcyQNOXsZV2fD_BalpPRDzAoSlEYxgDeXtnm9wd9EKHp9MeBiBRNgJJMuajXHPNsfwS7N_O5RXb8GJHd02xxcwrB5WA6i0ODBQTQW9DMg-QtllrXct8iDrdeei4QfPkBKgA_kUtBp6tK7tY-OfLj4eYQMa9GeHDv_poP89t9KHuWC3-ntvKp12MoqHTukdHRNdolhY3wimBI?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+			<styleUrl>#poly-E65100-1200-76</styleUrl>
+			<ExtendedData>
+				<Data name="gx_media_links">
+					<value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKv-VA4RNml-UOI4p7hzeW1fRr8mONfjD0LhBKYMJOG0wR2NcyQNOXsZV2fD_BalpPRDzAoSlEYxgDeXtnm9wd9EKHp9MeBiBRNgJJMuajXHPNsfwS7N_O5RXb8GJHd02xxcwrB5WA6i0ODBQTQW9DMg-QtllrXct8iDrdeei4QfPkBKgA_kUtBp6tK7tY-OfLj4eYQMa9GeHDv_poP89t9KHuWC3-ntvKp12MoqHTukdHRNdolhY3wimBI?fife=s16383</value>
+				</Data>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.0544874,24.8428033,0 67.0541084,24.8426223,0 67.0539903,24.8426709,0 67.05361480000001,24.8431334,0 67.05345389999999,24.8430604,0 67.0539134,24.8423202,0 67.05458,24.84266819999999,0 67.0544874,24.8428033,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark>
+			<name>s.no 122</name>
+			<description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKtUyAGw1zrLjmmC3DaLt__X7JDxsIwTZQkYU3_Vy7wOzC5FIfSkN-KWqrCnBen3MS4FAhagxdzM0EUJjrEB1dk1rpLP7RfueICuUnIPsNYvxXJd5curotqKx0XrdjcPaJM1bjqzTKT5Qr5w4GiZaDuHjVSvyLv7EXoce9-cKyjC54IKbB9d-Lpgqtt-PaIYKKkNgrIkTCRFokjhRAVvVtQxgt47qQf8nvUXVzuZsLszMKjlYc8zpAuiuiw?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+			<styleUrl>#poly-E65100-1200-76</styleUrl>
+			<ExtendedData>
+				<Data name="gx_media_links">
+					<value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKtUyAGw1zrLjmmC3DaLt__X7JDxsIwTZQkYU3_Vy7wOzC5FIfSkN-KWqrCnBen3MS4FAhagxdzM0EUJjrEB1dk1rpLP7RfueICuUnIPsNYvxXJd5curotqKx0XrdjcPaJM1bjqzTKT5Qr5w4GiZaDuHjVSvyLv7EXoce9-cKyjC54IKbB9d-Lpgqtt-PaIYKKkNgrIkTCRFokjhRAVvVtQxgt47qQf8nvUXVzuZsLszMKjlYc8zpAuiuiw?fife=s16383</value>
+				</Data>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.05935890000001,24.8407691,0 67.05928919999999,24.8406377,0 67.05954800000001,24.8404369,0 67.059713,24.8404612,0 67.0597479,24.8406316,0 67.05935890000001,24.8407691,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark>
+			<name>s.no 23 s.no 42</name>
+			<description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKvwNmQ2faAkh1Q8t_Ug76shYnH_p-E1AHfrmfkvu3FdClSUZjW4odKeKCG5sfEP_oRwTHUVzID-Zj8bOju-BgRx_aBQB_zYnbd-LaUtesstfmniiH58BwUJ_ZshoP5aXe6em5871Jtozcixmq5nF-G9AU_sn0H84LXem2zjHZhuY5YTMmTlgn0pw2BbR9iLQ5T8Vtjkc7ezWDfyQQcKBFP8rsXIG2OxaHYvHYlaA6VSIE9X5dSzuPyuW3c?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+			<styleUrl>#poly-E65100-1200-76</styleUrl>
+			<ExtendedData>
+				<Data name="gx_media_links">
+					<value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKvwNmQ2faAkh1Q8t_Ug76shYnH_p-E1AHfrmfkvu3FdClSUZjW4odKeKCG5sfEP_oRwTHUVzID-Zj8bOju-BgRx_aBQB_zYnbd-LaUtesstfmniiH58BwUJ_ZshoP5aXe6em5871Jtozcixmq5nF-G9AU_sn0H84LXem2zjHZhuY5YTMmTlgn0pw2BbR9iLQ5T8Vtjkc7ezWDfyQQcKBFP8rsXIG2OxaHYvHYlaA6VSIE9X5dSzuPyuW3c?fife=s16383</value>
+				</Data>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.0606056,24.8473454,0 67.060383,24.8473685,0 67.0603696,24.8473308,0 67.0603414,24.84732959999999,0 67.0603267,24.8472261,0 67.0603615,24.8472176,0 67.0603589,24.8471848,0 67.06059620000001,24.8471519,0 67.06059620000001,24.847203,0 67.0606257,24.8471981,0 67.06064050000001,24.8472979,0 67.0606083,24.8473113,0 67.0606056,24.8473454,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark>
+			<name>s.no 37</name>
+			<description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKufm6_DPfySD1GojEkzWXiNpG6Al6hUQq9W3akrZgWGorsYIJCl5tbzdYFcKU1_8tEArImDkbB_nzbx82gWVLHnbCybdQ0YUjXaw7yRXqoDbM6WwTuXNQQaiTKNUprR5YZJg5QkWN6bpu8H5umA2KSTH-sELg5Yp8GkSo699yjzHNNK89DHsB69zyJds0JRzh9aNgaWZxUR6VNypvxRRtCO9jAyyf8Vs5Q2b0M-__k3Hh0rzWULO7W-Hig?fife=s16383" height="200" width="auto" /><br><br>]]></description>
+			<styleUrl>#poly-E65100-1200-76</styleUrl>
+			<ExtendedData>
+				<Data name="gx_media_links">
+					<value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ADbDBKufm6_DPfySD1GojEkzWXiNpG6Al6hUQq9W3akrZgWGorsYIJCl5tbzdYFcKU1_8tEArImDkbB_nzbx82gWVLHnbCybdQ0YUjXaw7yRXqoDbM6WwTuXNQQaiTKNUprR5YZJg5QkWN6bpu8H5umA2KSTH-sELg5Yp8GkSo699yjzHNNK89DHsB69zyJds0JRzh9aNgaWZxUR6VNypvxRRtCO9jAyyf8Vs5Q2b0M-__k3Hh0rzWULO7W-Hig?fife=s16383</value>
+				</Data>
+			</ExtendedData>
+			<Polygon>
+				<outerBoundaryIs>
+					<LinearRing>
+						<tessellate>1</tessellate>
+						<coordinates>
+							67.05928470000001,24.8458821,0 67.0588985,24.8457994,0 67.05899909999999,24.8455402,0 67.0593478,24.8456181,0 67.0593411,24.8457568,0 67.05928470000001,24.8458821,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.6.10201"></atom:link>
+	</Folder>
+</Document>
+</kml>

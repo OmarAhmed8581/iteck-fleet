@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>location monitoring</title>
+    <link rel="shortcut icon" type="image/x-icon" href="placeholder.png" />
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+        integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+        integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+        crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
+        integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+        integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+        crossorigin="anonymous"></script>
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+
+
+    <style>
+        .bd-placeholder-img {
+            font-size: 1.125rem;
+            text-anchor: middle;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        @media (min-width: 768px) {
+            .bd-placeholder-img-lg {
+                font-size: 3.5rem;
+            }
+        }
+
+        li:hover {
+            background-color: yellow;
+            color: black;
+        }
+    </style>
+
+
+</head>
+
+<body style="width: 100%; height:100%;" ;>
+
+    <div class="d-flex flex-column flex-md-row align-items-center p-3 px-md-4 mb-3 bg-white border-bottom shadow-sm">
+        <img src="placeholder.png" style="margin-right: 1%" ;>
+        <h5 class="my-0 mr-md-auto font-weight-normal">Location Monitoring Application</h5>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-4">
+                <div style="height: 550px; overflow: auto;">
+                    <p style="text-align:center;" ;><b>USERS</b></p>
+                    <ul id="users" class="list-group"></ul>
+                </div>
+            </div>
+            <div class="col-8">
+                <p style="text-align:center;" ;><b>LOCATIONS</b></p>
+                <div style="height: 550px;" ; id="map"></div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <script src="https://www.gstatic.com/firebasejs/6.2.4/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/6.2.4/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/6.2.4/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/3.1.0/firebase-database.js"></script>
+
+    <script>
+        var map;
+        // Initialize and add the map
+        function initMap() {
+            // The location of Uluru
+            var uluru = { lat: 24.8653799, lng: 67.0876353 };
+            // The map, centered at Uluru
+            map = new google.maps.Map(
+                document.getElementById('map'), { zoom: 10, center: uluru });
+            // The marker, positioned at Ulur
+        }
+
+        var firebaseConfig = {
+            apiKey: "AIzaSyD03In7B0PyXDTqRQPC_x_KD5prEun6tJ8",
+            authDomain: "i-am-here-45568.firebaseapp.com",
+            databaseURL: "https://i-am-here-45568.firebaseio.com",
+            projectId: "i-am-here-45568",
+            storageBucket: "",
+            messagingSenderId: "685891940734",
+            appId: "1:685891940734:web:3bb58a863dddd72f"
+        };
+        // Initialize Firebase
+        firebase.initializeApp(firebaseConfig);
+
+        $(document).ready(function () {
+
+            var marker;
+            var cRId = null;
+
+            //fetch requests data
+            var rootRef = firebase.database().ref('users/');
+            rootRef.on("value", function (snapshot) {
+                $("#users").empty();
+                if (snapshot.exists()) {
+                    snapshot.forEach(function (childSnapshot) {
+                        var keys_one = childSnapshot.key;
+                        var recDateRef = firebase.database().ref('users/' + keys_one + "/");
+                        recDateRef.once("value", function (snapshot) {
+                            if (snapshot.exists()) {
+                                var childData = snapshot.val();
+                                $("#users").append('<li ' +
+                                    'class="list-group-item">' + childData.email + '<br>' +
+                                    '<button title="exploredata" id="' + keys_one + '">Location</button>' +
+                                    ' <button title="exploreHistory" id="' + keys_one + '">history</button></li>');
+                            }
+                        });
+                    });
+
+                    $("[title|='exploredata']").click(function (event) {
+                        var status = "users/" + $(this).attr('id');
+                        cRId = $(this).attr('id');
+                        setListner(cRId);
+                        zoomToLocation(status);
+                    });
+
+                    $("[title|='exploreHistory']").click(function (event) {
+                        var status = "users/" + $(this).attr('id');
+                        histoty(status);
+                    });
+                }
+            });
+
+            function histoty(root) {
+                var markersArray = [];
+                var usersName = [];
+                if (marker != null) {
+                    marker.setMap(null);
+                }
+
+                var rootRef = firebase.database().ref(root + "/history/");
+                rootRef.on("value", function (snapshot) {
+                    if (snapshot.exists()) {
+                        snapshot.forEach(function (childSnapshot) {
+                            var keys_one = childSnapshot.key;
+                            var recDateRef = firebase.database().ref(root + "/history/"+keys_one+"/");
+                            recDateRef.once("value", function (snapshot) {
+                                if (snapshot.exists()) {
+                                    var childData = snapshot.val();
+                                    var lats = childData.lat;
+                                    var longs = childData.lng;
+                                    var uluru = { lat: lats, lng: longs };
+                                    usersName.push(childData.username);
+                                    markersArray.push(uluru);
+
+                                    marker = new google.maps.Marker({
+                                    position: uluru,
+                                    map: map,
+                                    title: childData.username,
+                                    icon: 'http://maps.google.com/mapfiles/ms/icons/blue-dot.png'
+                                }); 
+
+                                map.setZoom(17);
+                                map.panTo(marker.position);
+
+                                    
+                                }
+                            });
+                        });
+
+                    }else{
+                        alert("No Data Found..!!")
+                    }
+                });
+
+            }
+
+            function zoomToLocation(status) {
+                if (marker != null) {
+                    marker.setMap(null);
+                }
+                var recDateRef = firebase.database().ref(status);
+                recDateRef.once("value", function (snapshot) {
+                    if (snapshot.exists()) {
+                        var childData = snapshot.val();
+                        var lats = childData.lat;
+                        var longs = childData.lng;
+
+                        var uluru = { lat: lats, lng: longs };
+                        marker = new google.maps.Marker({
+                            position: uluru,
+                            map: map,
+                            title: childData.username,
+                            icon: 'http://maps.google.com/mapfiles/ms/icons/red-dot.png'
+                        });
+
+                        var contentString = '<div class="card" style="width: 18rem;">' +
+                            '<div class="card-body">' +
+                            '<h5 class="card-title">' + childData.username + '</h5>' +
+                            '<table class="table table-bordered">' +
+                            '<thead></thead><tbody>' +
+                            '<tr><td>Contact</td><td>' + childData.emgcontact + '</td></tr>' +
+                            '<tr><td>Address</td><td>' + childData.address + '</td></tr>' +
+                            '<tr><td>Email</td><td>' + childData.email + '</td></tr>' +
+                            '</tbody></table>' +
+                            '</div></div>';
+
+
+                        map.setZoom(15);
+                        map.panTo(marker.position);
+                        var infowindow = new google.maps.InfoWindow({
+                            content: contentString
+                        });
+                        marker.addListener('click', function () {
+                            infowindow.open(map, marker);
+                        });
+
+                    }
+                });
+            }
+
+
+
+            function setListner(id) {
+                var shareRef = firebase.database().ref("users/" + id + "/history/")
+                    .on("child_added", function (snapshot) {
+                        if (marker != null) {
+                            marker.setMap(null);
+                        }
+
+
+                        var userDetails = snapshot.val();
+                        var latitude = userDetails.lat;
+                        var longitude = userDetails.lng
+
+                        var uluru = { lat: latitude, lng: longitude };
+                        marker = new google.maps.Marker({
+                            position: uluru,
+                            map: map,
+                            title: userDetails.username
+                        });
+
+                        map.panTo(marker.position);
+                        map.setZoom(18);
+                        map.panTo(marker.position);
+
+
+
+                    });
+            }
+
+        });
+
+    </script>
+
+    <script async defer
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAUWqisbxekj7TNwTlObEXAOaV-T8-cM_0&callback=initMap">
+        </script>
+
+
+</body>
+
+</html>

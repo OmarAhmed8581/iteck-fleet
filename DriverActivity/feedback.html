@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pool Car Feedback</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/lobibox@1.2.7/dist/css/lobibox.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      /* Basic styling for the form fields */
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f9f9f9;
+        padding: 10px;
+      }
+
+      /* Card container styles */
+      .wrapper {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      /* Form container styles */
+      .form-container {
+        max-width: 600px;
+        padding: 20px 40px;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        width: 100%;
+      }
+      /* .form-group {
+        margin-bottom: 35px;
+      } */
+
+      /* Style the dropdown container */
+      .form-group select {
+        display: block;
+        width: 100%;
+        padding: 8px;
+        font-size: 16px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        background-color: #fff;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      /* Hover and focus effects */
+      .form-group select:hover,
+      .form-group select:focus {
+        border-color: #007bff;
+        outline: none;
+        box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+      }
+
+      /* Style the dropdown options */
+      .form-group select option {
+        padding: 10px;
+        font-size: 16px;
+      }
+
+      /* General form group spacing */
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      /* Label styling */
+      .form-group label {
+        display: block;
+        font-size: 16px;
+
+        color: #007bff; /* Bootstrap blue */
+        margin-bottom: 2px;
+      }
+
+      /* Simple input styling */
+      .form-group input {
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        background-color: #f8f9fa; /* Light gray background */
+        color: #333;
+      }
+
+      /* Read-only input styling */
+      .form-group input:read-only {
+        cursor: not-allowed;
+        border-color: #ddd;
+      }
+
+      .header {
+        position: relative;
+        margin-bottom: 40px;
+      }
+
+      .header h2 {
+        text-align: center;
+        flex-grow: 1;
+        margin: 0;
+        font-size: 22px;
+        font-weight: bold;
+      }
+
+      .logo {
+        left: 0;
+        width: 95px;
+        height: 70px;
+      }
+      /* Form input fields (for all fields) */
+
+      .feedback-question label {
+        display: block;
+        font-size: 16px;
+        margin-bottom: 10px;
+        /* color: #555; */
+        color: #007bff;
+      }
+      .feedback-question {
+        /* margin-bottom: 18px; */
+        text-align: left;
+        margin-top: 22px;
+      }
+      /* Disabled fields styling */
+
+      /* Star Rating styles for the last question */
+      .star-rating {
+        display: inline-flex;
+        justify-content: center;
+        gap: 10px;
+      }
+
+      .star {
+        font-size: 30px;
+        color: #ccc;
+        cursor: pointer;
+      }
+
+      .star.filled {
+        color: #ffcc00;
+      }
+
+      /* Submit button style */
+      .submit-feedback {
+        padding: 12px 25px;
+        background-color: #2c86e6;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        font-size: 18px;
+        cursor: pointer;
+        width: 100%;
+        margin-top: 20px;
+        transition: background-color 0.3s ease;
+      }
+
+      .submit-feedback:hover {
+        background-color: #1e5188;
+      }
+      .access-denied {
+        position: absolute;
+        top: 50%;
+        width: 100%;
+      }
+
+      .access-denied h2 {
+        font-size: 24px;
+        color: red;
+        margin-left: 10px; /* Space between the icon and the text */
+      }
+
+      .access-denied i {
+        font-size: 61px;
+        color: red;
+        margin-right: 2px;
+        display: inline-block;
+      }
+
+      .access-denied .message-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      #loaderContainer {
+        display: none; /* Hidden by default */
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(0, 0, 0, 0.5); /* Dark background */
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+      }
+
+      .loader {
+        border: 8px solid #f3f3f3; /* Light gray */
+        border-top: 8px solid #3274d8; /* Blue */
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        animation: spin 1s linear infinite;
+      }
+
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+      .success-message {
+        left: 50%;
+        transform: translate(-50%, -50%);
+        top: 50%;
+        position: absolute;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .success-message i {
+        margin-right: 10px;
+        font-size: 50px;
+        font-weight: bold;
+      }
+      .submitted-message {
+        left: 50%;
+        transform: translate(-50%, -50%);
+        top: 50%;
+        position: absolute;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .submitted-message i {
+        margin-right: 10px;
+        font-size: 50px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="loaderContainer">
+      <div class="loader"></div>
+    </div>
+    <!-- Access Denied Section -->
+    <div class="access-denied" id="access-denied" style="display: none">
+      <div class="message-container">
+        <i class="fas fa-ban"></i>
+        <!-- Font Awesome Icon -->
+        <h2>Access Denied</h2>
+      </div>
+    </div>
+
+    <div class="success-message" style="display: none">
+      <i class="fa-solid fa-circle-check" style="color: #63e6be"></i>
+      <h3 style="font-size: 22px">FeedBack Has Already Been Submitted</h3>
+    </div>
+
+    <div class="submitted-message" style="display: none">
+      <i
+        class="fa-solid fa-circle-check"
+        style="color: #63e6be; font-size: 50px"
+      ></i>
+      <h2 style="font-size: 22px">
+        Thank you, your feedback has been submitted.
+      </h2>
+    </div>
+
+    <div class="wrapper">
+      <div class="form-container">
+        <div class="header">
+          <img src="./Logo (1).png" alt="Logo" class="logo" />
+          <h2>FeedBack</h2>
+        </div>
+        <form id="savefeedback">
+          <!-- First 4 fields that are disabled and require Material Design input -->
+          <div class="form-group">
+            <label for="feedb_staffname">Staff Name</label>
+            <input
+              type="text"
+              id="feedb_staffname"
+              name="feedb_staffname"
+              required
+              readonly
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="feedb_employeecode">Employee Code</label>
+            <input
+              type="text"
+              id="feedb_employeecode"
+              name="employee"
+              required
+              readonly
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="feedb_drivername">Driver Name</label>
+            <input
+              type="text"
+              id="feedb_drivername"
+              name="feedb_drivername"
+              required
+              readonly
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="on-time"
+              >Overall Vehicle Maintenance And Condition?</label
+            >
+            <select
+              id="on-time"
+              name="vehicle-condition"
+              class="browser-default"
+            >
+              <option value="" disabled selected>Select Option</option>
+              <option value="excellent">Excellent</option>
+              <option value="good">Good</option>
+              <option value="average">Average</option>
+              <option value="poor">Poor</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="car-condition"
+              >Efficiency of the Vehicle's Condition at the Start of the
+              Trip?</label
+            >
+            <select
+              id="car-condition"
+              name="vehicle-condition"
+              class="browser-default"
+            >
+              <option value="" disabled selected>Select Option</option>
+              <option value="excellent">Excellent</option>
+              <option value="good">Good</option>
+              <option value="average">Average</option>
+              <option value="poor">Poor</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="operator-dressed"
+              >Efficiency of the Vehicle's Condition at the End of the
+              Trip?</label
+            >
+            <select
+              id="operator-dressed"
+              name="vehicle-condition"
+              class="browser-default"
+            >
+              <option value="" disabled selected>Select Option</option>
+              <option value="excellent">Excellent</option>
+              <option value="good">Good</option>
+              <option value="average">Average</option>
+              <option value="poor">Poor</option>
+            </select>
+          </div>
+
+          <!--  -->
+
+          <!-- Rating Section -->
+          <div class="feedback-question">
+            <label for="ride-comfort">Please Give Us Feedback</label>
+            <div class="star-rating" id="rating">
+              <span class="star" data-value="1">&#9733;</span>
+              <span class="star" data-value="2">&#9733;</span>
+              <span class="star" data-value="3">&#9733;</span>
+              <span class="star" data-value="4">&#9733;</span>
+              <span class="star" data-value="5">&#9733;</span>
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <button class="submit-feedback" type="submit">Submit Feedback</button>
+        </form>
+      </div>
+    </div>
+  </body>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- Select2 JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.min.js"></script>
+
+  <!-- Bootstrap Bundle (Ensure only one Bootstrap JS is included) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- DataTables JS -->
+  <script src="https://cdn.datatables.net/1.13.5/js/jquery.dataTables.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lobibox@1.2.7/dist/js/lobibox.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+  <script>
+    let selectedRating = 0;
+
+    document.querySelectorAll(".star-rating").forEach(function (starContainer) {
+      starContainer.addEventListener("click", function (event) {
+        const selectedStar = event.target; // The clicked star
+        const stars = selectedStar.parentNode.children; // All the stars in the container
+        selectedRating = selectedStar.getAttribute("data-value"); // Get the data-value of the clicked star
+
+        console.log("Selected Rating:", selectedRating); // Log the selected rating
+
+        // Check if the clicked star is already filled
+        const isStarFilled = selectedStar.classList.contains("filled");
+
+        // Remove 'filled' class from all stars if the clicked star was filled
+        if (isStarFilled) {
+          Array.from(stars).forEach((star) => star.classList.remove("filled"));
+        } else {
+          // Remove 'filled' class from all stars and then add it up to the clicked one
+          Array.from(stars).forEach((star) => star.classList.remove("filled"));
+          for (let i = 0; i <= Array.from(stars).indexOf(selectedStar); i++) {
+            stars[i].classList.add("filled");
+          }
+        }
+      });
+    });
+
+    function showNotification(type, message) {
+      Lobibox.notify(type, {
+        pauseDelayOnHover: true,
+        size: "mini",
+        lines: 5,
+        rounded: true,
+        icon:
+          type === "success"
+            ? "fa-solid fa-circle-check"
+            : "fa-solid fa-circle-xmark",
+        delayIndicator: false,
+        continueDelayOnInactiveTab: false,
+        position: "top right",
+        msg: message,
+        sound: false,
+      });
+    }
+    function handleLoader(des) {
+      const loaderContainer = document.getElementById("loaderContainer");
+      console.log("Setting loader display to: " + des); // Debugging
+
+      loaderContainer.style.display = des;
+
+      if (des === "block") {
+        document.body.style.overflow = "hidden"; // Disable scrolling
+      } else {
+        document.body.style.overflow = "auto"; // Enable scrolling
+      }
+    }
+    function showAccessDenied() {
+      // Hide the form container
+      const formContainer = document.querySelector(".form-container");
+      if (formContainer) {
+        formContainer.style.display = "none"; // Hide the form
+      }
+
+      // Show the access denied message
+      const accessDenied = document.getElementById("access-denied");
+      if (accessDenied) {
+        accessDenied.style.display = "block"; // Show access denied
+      }
+    }
+    let token; // Declare the token variable globally
+
+    $(document).ready(function () {
+      // Get the token from the query parameters
+      token = getQueryParam("q");
+      console.log("Token:", token);
+
+      const apiUrl =
+        "./controller/token.php";
+
+      const formdata = new FormData();
+      formdata.append("token", token);
+
+      $.ajax({
+        url: apiUrl,
+        type: "POST",
+        data: formdata,
+        processData: false, // Do not process data
+        contentType: false, // Do not set content-type (necessary when sending FormData)
+        success: function (data) {
+          console.log("Success data:", data); // Debug log
+
+          // Handle response and display data if needed
+          if (data.success) {
+            if (data.data.is_feedback) {
+              console.log("yes"); //prompt feedback sumbitted
+              $(".form-container").hide(); // Hide the form
+              $(".success-message").show();
+            }
+            document.getElementById("feedb_staffname").value =
+              data.data.staffname;
+            document.getElementById("feedb_employeecode").value =
+              data.data.employeecode;
+            document.getElementById("feedb_drivername").value =
+              data.data.drivername;
+            document.getElementById("feedb_vehicleno").value = data.data.reg;
+            console.log("Data fetched successfully:", data);
+          } else {
+            console.log("Failed to fetch data.");
+
+            showAccessDenied();
+          }
+        },
+        error: function (xhr, status, error) {
+          console.log("Error:", error); // Debug log
+          alert("An error occurred. Please try again.");
+          showAccessDenied();
+        },
+      });
+    });
+
+    function getQueryParam(param) {
+      const urlParams = new URLSearchParams(window.location.search);
+      return urlParams.get(param);
+    }
+
+    document
+      .getElementById("savefeedback")
+      .addEventListener("submit", function (e) {
+        e.preventDefault(); // Prevent page refresh on form submission
+
+        // Collect form data
+        let q1 = document.getElementById("on-time").value.trim();
+        let q2 = document.getElementById("car-condition").value.trim();
+        let q3 = document.getElementById("operator-dressed").value.trim();
+
+        let rating = selectedRating;
+        console.log(rating);
+
+        // Create FormData object
+        let formdata = new FormData();
+        formdata.append("token", token); // Use the globally available token
+        formdata.append("rating", rating);
+        formdata.append("q1", q1);
+        formdata.append("q2", q2);
+        formdata.append("q3", q3);
+
+        // Send data via AJAX
+        $.ajax({
+          url: "./controller/feedback.php",
+          type: "POST",
+          data: formdata,
+          processData: false,
+          contentType: false,
+          beforeSend: function () {
+            handleLoader("flex"); // Show loader before the request is sent
+          },
+          success: function (data) {
+            console.log("Success data:", data); // Debug log
+
+            // Display notification based on response
+            if (data.success) {
+              showNotification("success", data.message);
+              $(".form-container").hide(); // Hide the form
+              $(".submitted-message").show();
+            } else {
+              showNotification("error", data.message);
+            }
+          },
+          complete: function () {
+            handleLoader("none"); // Hide loader once request completes
+          },
+          error: function (xhr, status, error) {
+            console.log("Error:", error); // Debug log
+            showNotification("error", "An error occurred. Please try again.");
+          },
+        });
+      });
+  </script>
+</html>

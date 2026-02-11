@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!--favicon-->
+    <!-- <link rel="icon" href="assets/images/favicon-32x32.png" type="image/png" /> -->
+    <!--plugins-->
+    <link
+      href="assets/plugins/vectormap/jquery-jvectormap-2.0.2.css"
+      rel="stylesheet"
+    />
+    <link href="assets/plugins/simplebar/css/simplebar.css" rel="stylesheet" />
+    <link
+      href="assets/plugins/perfect-scrollbar/css/perfect-scrollbar.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/plugins/metismenu/css/metisMenu.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/plugins/datatable/css/dataTables.bootstrap5.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- loader-->
+    <link href="assets/css/pace.min.css" rel="stylesheet" />
+    <script src="assets/js/pace.min.js"></script>
+    <!-- Bootstrap CSS -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/bootstrap-extended.css" rel="stylesheet" />
+    <link href="assets/css/bootstrap-extended.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="assets/css/app.css" rel="stylesheet" />
+    <link href="assets/css/icons.css" rel="stylesheet" />
+
+    <title>Dashboard | CEO</title>
+
+    <style>
+      .nav-pills .nav-link.active,
+      .nav-pills .show > .nav-link {
+        color: #fff;
+        background-color: #737c7f;
+      }
+      .nav-link {
+        color: #ffffff;
+      }
+      .nav-link:focus,
+      .nav-link:hover {
+        color: #ffffff;
+        background: #7780836b !important;
+      }
+      li.nav-item {
+        margin-right: 5px;
+      }
+      .form-select {
+        background-color: transparent !important;
+      }
+      .dataTableScroll {
+        width: 100%;
+        overflow-y: auto;
+        padding-bottom: 20px;
+      }
+
+      .dataTableScroll::-webkit-scrollbar-track {
+        -webkit-box-shadow: inset 0 0 3px rgba(0, 0, 0, 0.3);
+        border-radius: 10px;
+        background-color: #dddddd;
+        width: 6px;
+      }
+
+      .dataTableScroll::-webkit-scrollbar {
+        width: 6px;
+        background-color: #dddddd;
+        border-radius: 10px;
+      }
+
+      .dataTableScroll::-webkit-scrollbar-thumb {
+        border-radius: 10px;
+        -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+        background-color: #555;
+      }
+    </style>
+  </head>
+
+  <body class="bg-theme bg-theme2">
+    <!--wrapper-->
+    <div class="wrapper">
+      <!--start header -->
+      <header>
+        <div
+          class="topbar d-flex align-items-center"
+          style="left: 0 !important"
+        ></div>
+      </header>
+      <!--end header -->
+      <!--start page wrapper -->
+      <div class="page-wrapper" style="margin-left: 0 !important">
+        <div class="page-content">
+          <div class="row">
+            <div class="col-lg-9">
+              <div class="row">
+                <div class="col-lg-3 col-md-6 col-sm-12 my-2 d-none">
+                  <div class="card radius-10">
+                    <div class="card-body">
+                      <div class="align-items-center">
+                        <div>
+                          <div class="mb-3">
+                            <h5 class="my-1 text-white">Payment For</h5>
+                            <select
+                              class="form-select mb-3"
+                              aria-label="Default select example"
+                              style="
+                                background: rgb(0 0 0 / 15%);
+                                border: 1px solid rgb(255 255 255 / 15%);
+                              "
+                            >
+                              <option selected="">
+                                -- Select Payment For --
+                              </option>
+                              <option value="1">One</option>
+                              <option value="2">Two</option>
+                              <option value="3">Three</option>
+                            </select>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-12 my-2 d-none">
+                  <div class="card radius-10">
+                    <div class="card-body">
+                      <div class="align-items-center">
+                        <div>
+                          <div class="mb-3">
+                            <h5 class="my-1 text-white">Customer Type</h5>
+                            <select
+                              class="form-select mb-3"
+                              aria-label="Default select example"
+                              style="
+                                background: rgb(0 0 0 / 15%);
+                                border: 1px solid rgb(255 255 255 / 15%);
+                              "
+                            >
+                              <option selected="">
+                                -- Select Customer Type --
+                              </option>
+                              <option value="1">One</option>
+                              <option value="2">Two</option>
+                              <option value="3">Three</option>
+                            </select>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-12 my-2 d-none">
+                  <div class="card radius-10">
+                    <div class="card-body">
+                      <div class="align-items-center">
+                        <div>
+                          <div class="mb-3">
+                            <h5 class="my-1 text-white">Month</h5>
+                            <input type="date" class="form-control" />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-12 my-2 d-none">
+                  <div class="card radius-10">
+                    <div class="card-body">
+                      <div class="align-items-center">
+                        <div>
+                          <div class="mb-3">
+                            <h5 class="my-1 text-white">Year</h5>
+                            <input type="date" class="form-control" />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-12">
+                  <div class="card radius-10">
+                    <div class="card-body py-4">
+                      <ul class="nav nav-pills mb-3" role="tablist">
+                        <!-- 
+                            Payment Tab Button
+                           -->
+
+                        <li class="nav-item" role="presentation">
+                          <a
+                            class="nav-link active"
+                            data-bs-toggle="pill"
+                            href="#payment"
+                            role="tab"
+                            aria-selected="true"
+                          >
+                            <div class="d-flex align-items-center">
+                              <div class="tab-icon">
+                                <i
+                                  class="fa-solid fa-sack-dollar font-16 my-1 mx-1"
+                                ></i>
+                                <!-- <i class="bx bx-money"></i> -->
+                              </div>
+                              <div class="tab-title">Payment</div>
+                            </div>
+                          </a>
+                        </li>
+
+                        <!-- 
+                            Operation
+                           -->
+                        <li class="nav-item" role="presentation">
+                          <a
+                            class="nav-link"
+                            data-bs-toggle="pill"
+                            href="#installation"
+                            role="tab"
+                            aria-selected="false"
+                            tabindex="-1"
+                          >
+                            <div class="d-flex align-items-center">
+                              <div class="tab-icon">
+                                <i
+                                  class="fa-solid fa-users-gear font-16 my-1 mx-1"
+                                ></i>
+                              </div>
+
+                              <div class="tab-title">Operation</div>
+                            </div>
+                          </a>
+                        </li>
+                      </ul>
+                      <div class="tab-content" id="pills-tabContent">
+                        <!-- 
+                            Payement Tab-Content
+                           -->
+                        <div
+                          class="tab-pane fade active show"
+                          id="payment"
+                          role="tabpanel"
+                        >
+                          <h2 class="text-center">Payment Record</h2>
+                          <div class="table-responsive my-4 mx-2">
+                            <table
+                              id="paymentReceiving"
+                              class="table table-striped table-bordered"
+                            >
+                              <thead>
+                                <tr>
+                                  <th>S.NO</th>
+                                  <th>Date</th>
+                                  <th>Logged Entries</th>
+                                  <th>Logged Amount</th>
+                                  <th>Approved Entries</th>
+                                  <th>Approved Amount</th>
+                                  <th>Rejected Entries</th>
+                                  <th>Rejected Amount</th>
+                                  <th>Pending Entries</th>
+                                  <th>Pending Amount</th>
+                                </tr>
+                              </thead>
+                              <tbody></tbody>
+                              <tfoot>
+                                <tr>
+                                  <th>S.NO</th>
+                                  <th>Date</th>
+                                  <th>Logged Entries</th>
+                                  <th>Logged Amount</th>
+                                  <th>Approved Entries</th>
+                                  <th>Approved Amount</th>
+                                  <th>Rejected Entries</th>
+                                  <th>Rejected Amount</th>
+                                  <th>Pending Entries</th>
+                                  <th>Pending Amount</th>
+                                </tr>
+                              </tfoot>
+                            </table>
+                          </div>
+                        </div>
+
+                        <!-- 
+                            Operation Tab-Content
+                           -->
+                        <div
+                          class="tab-pane fade"
+                          id="installation"
+                          role="tabpanel"
+                          data-read-aloud-multi-block="true"
+                        >
+                          <h2 class="text-center mb-4">Operation Record</h2>
+
+                          <ul class="nav nav-pills mb-3" role="tablist">
+                            <li class="nav-item" role="presentation">
+                              <a
+                                class="nav-link active"
+                                data-bs-toggle="pill"
+                                href="#customerSales"
+                                role="tab"
+                                aria-selected="false"
+                                tabindex="-1"
+                              >
+                                <div class="d-flex align-items-center">
+                                  <div class="tab-title">Customer Sales</div>
+                                </div>
+                              </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                              <a
+                                class="nav-link"
+                                data-bs-toggle="pill"
+                                href="#finance"
+                                role="tab"
+                                aria-selected="false"
+                                tabindex="-1"
+                              >
+                                <div class="d-flex align-items-center">
+                                  <div class="tab-title">Finance</div>
+                                </div>
+                              </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                              <a
+                                class="nav-link"
+                                data-bs-toggle="pill"
+                                href="#removalNr"
+                                role="tab"
+                                aria-selected="true"
+                              >
+                                <div class="d-flex align-items-center">
+                                  <div class="tab-title">Removal</div>
+                                </div>
+                              </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                              <a
+                                class="nav-link"
+                                data-bs-toggle="pill"
+                                href="#compliant"
+                                role="tab"
+                                aria-selected="false"
+                                tabindex="-1"
+                              >
+                                <div class="d-flex align-items-center">
+                                  <div class="tab-title">Compliant</div>
+                                </div>
+                              </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                              <a
+                                class="nav-link"
+                                data-bs-toggle="pill"
+                                href="#redoNR"
+                                role="tab"
+                                aria-selected="false"
+                                tabindex="-1"
+                              >
+                                <div class="d-flex align-items-center">
+                                  <div class="tab-title">Redo Nr</div>
+                                </div>
+                              </a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                              <a
+                                class="nav-link"
+                                data-bs-toggle="pill"
+                                href="#cr"
+                                role="tab"
+                                aria-selected="true"
+                              >
+                                <div class="d-flex align-items-center">
+                                  <div class="tab-title">CR</div>
+                                </div>
+                              </a>
+                            </li>
+                          </ul>
+
+                          <div class="tab-content" id="pills-tabContent">
+                            <!-- 
+                              customerSales Tab Content
+                             -->
+
+                            <div
+                              class="tab-pane fade active show"
+                              id="customerSales"
+                              role="tabpanel"
+                            >
+                              <div class="table-responsive">
+                                <table
+                                  id="customerSalesTable"
+                                  class="table table-striped table-bordered"
+                                >
+                                  <thead class="">
+                                    <tr>
+                                      <th>S.NO</th>
+                                      <th>Activate Vehicles</th>
+                                      <th>Installation Information</th>
+                                      <th>Installation Completed</th>
+                                      <th>Security Briefings Done</th>
+                                      <th>Security Briefings Pending</th>
+                                    </tr>
+                                  </thead>
+                                  <tbody id="customerSalesTbody">
+                                    <script>
+                                      for (let i = 1; i <= 50; i++) {
+                                        document.querySelector(
+                                          '#customerSalesTbody'
+                                        ).innerHTML += `<tr>
+                                    <td>${i}</td>
+                                    <td>02/27/2023</td>
+                                    <td>0</td>
+                                    <td>1</td>
+                                    <td>4</td>
+                                    <td>5</td>
+                                  </tr>`;
+                                      }
+                                    </script>
+
+                                    <!--  MMMM -->
+                                  </tbody>
+                                  <tfoot>
+                                    <tr>
+                                      <th>S.NO</th>
+                                      <th>Activate Vehicles</th>
+                                      <th>Installation Information</th>
+                                      <th>Installation Completed</th>
+                                      <th>Security Briefings Done</th>
+                                      <th>Security Briefings Pending</th>
+                                    </tr>
+                                  </tfoot>
+                                </table>
+                              </div>
+                            </div>
+
+                            <!-- 
+                              finance Tab Content
+                             -->
+
+                            <div
+                              class="tab-pane fade"
+                              id="finance"
+                              role="tabpanel"
+                              data-read-aloud-multi-block="true"
+                            >
+                              <div class="table-responsive">
+                                <table
+                                  id="financeTable"
+                                  class="table table-striped table-bordered"
+                                >
+                                  <thead class="">
+                                    <tr>
+                                      <th>S.NO</th>
+                                      <th>Retail Payement Logged In</th>
+                                      <th>Retail Payement Accepted</th>
+                                      <th>
+                                        Retail Payement Pending for Approval
+                                      </th>
+                                      <th>
+                                        Retail Vehicles Payement Outstanding
+                                        Count Fresh
+                                      </th>
+                                      <th>
+                                        Retail Vehicles Payement Outstanding
+                                        Count Renewal
+                                      </th>
+                                      <th>
+                                        Total Retail Vehicles Payement
+                                        Outstanding Count
+                                      </th>
+                                      <th>
+                                        Total Retail Vehicles Payement
+                                        Outstanding Count Beyond 60 Days
+                                      </th>
+                                      <th>
+                                        Total Retail Vehicles Payement
+                                        Outstanding Count Beyond 90 Days
+                                      </th>
+                                      <th>
+                                        Fleet/Fig Vehicles Payement Outstanding
+                                        Count Fresh
+                                      </th>
+                                      <th>
+                                        Fleet/Fig Vehicles Payement Outstanding
+                                        Count Renewal
+                                      </th>
+                                      <th>
+                                        Total Fleet/Fig Vehicles Payement
+                                        Outstanding Count
+                                      </th>
+                                      <th>
+                                        Total Fleet/Fig Vehicles Payement
+                                        Outstanding Count Beyond 60 Days
+                                      </th>
+                                      <th>
+                                        Total Fleet/Fig Vehicles Payement
+                                        Outstanding Count Beyond 90 Days
+                                      </th>
+                                    </tr>
+                                  </thead>
+                                  <tbody id="financeTableTbody">
+                                    <script>
+                                      for (let i = 1; i <= 50; i++) {
+                                        document.querySelector(
+                                          '#financeTableTbody'
+                                        ).innerHTML += `<tr>
+                                  <td>${i}</td>
+                                  <td>02/27/2023</td>
+                                  <td>0</td>
+                                  <td>1</td>
+                                  <td>4</td>
+                                  <td>5</td>
+                                  <td>02/27/2023</td>
+                                  <td>0</td>
+                                  <td>1</td>
+                                  <td>4</td>
+                                  <td>5</td>
+                                  <td>1</td>
+                                  <td>4</td>
+                                  <td>5</td>
+                                </tr>`;
+                                      }
+                                    </script>
+
+                                    <!--  MMMM -->
+                                  </tbody>
+                                  <tfoot>
+                                    <tr>
+                                      <th>S.NO</th>
+                                      <th>Retail Payement Logged In</th>
+                                      <th>Retail Payement Accepted</th>
+                                      <th>
+                                        Retail Payement Pending for Approval
+                                      </th>
+                                      <th>
+                                        Retail Vehicles Payement Outstanding
+                                        Count Fresh
+                                      </th>
+                                      <th>
+                                        Retail Vehicles Payement Outstanding
+                                        Count Renewal
+                                      </th>
+                                      <th>
+                                        Total Retail Vehicles Payement
+                                        Outstanding Count
+                                      </th>
+                                      <th>
+                                        Total Retail Vehicles Payement
+                                        Outstanding Count Beyond 60 Days
+                                      </th>
+                                      <th>
+                                        Total Retail Vehicles Payement
+                                        Outstanding Count Beyond 90 Days
+                                      </th>
+                                      <th>
+                                        Fleet/Fig Vehicles Payement Outstanding
+                                        Count Fresh
+                                      </th>
+                                      <th>
+                                        Fleet/Fig Vehicles Payement Outstanding
+                                        Count Renewal
+                                      </th>
+                                      <th>
+                                        Total Fleet/Fig Vehicles Payement
+                                        Outstanding Count
+                                      </th>
+                                      <th>
+                                        Total Fleet/Fig Vehicles Payement
+                                        Outstanding Count Beyond 60 Days
+                                      </th>
+                                      <th>
+                                        Total Fleet/Fig Vehicles Payement
+                                        Outstanding Count Beyond 90 Days
+                                      </th>
+                                    </tr>
+                                  </tfoot>
+                                </table>
+                              </div>
+                            </div>
+
+                            <!-- 
+                              removalNr Tab Content
+                             -->
+
+                            <div
+                              class="tab-pane fade"
+                              id="removalNr"
+                              role="tabpanel"
+                              data-read-aloud-multi-block="true"
+                            >
+                              <div class="table-responsive">
+                                <table
+                                  id="removalNRTable"
+                                  class="table table-striped table-bordered"
+                                >
+                                  <thead class="">
+                                    <tr>
+                                      <th>S.NO</th>
+
+                                      <th>Removal Intimation Logged</th>
+                                      <th>Removal Pending</th>
+                                      <th>Removal Completed</th>
+                                      <th>
+                                        Removal Intimated But Segment Converted
+                                      </th>
+                                      <th>
+                                        Segment Converted for Vehicles not
+                                        Removal Intimated
+                                      </th>
+                                      <th>Removal / Transfer Count</th>
+                                      <th>Deactivated Count</th>
+                                    </tr>
+                                  </thead>
+                                  <tbody id="removalNRTbody">
+                                    <script>
+                                      for (let i = 1; i <= 50; i++) {
+                                        document.querySelector(
+                                          '#removalNRTbody'
+                                        ).innerHTML += `<tr>
+                                  <td>${i}</td>
+                                  <td>02/27/2023</td>
+                                  
+                                  <td>4</td>
+                                  <td>5</td>
+                                  <td>0</td>
+                                  <td>1</td>
+                                  <td>4</td>
+                                  <td>5</td>
+                                </tr>`;
+                                      }
+                                    </script>
+
+                                    <!--  MMMM -->
+                                  </tbody>
+                                  <tfoot>
+                                    <tr>
+                                      <th>S.NO</th>
+                                      <th>Removal Intimation Logged</th>
+                                      <th>Removal Pending</th>
+                                      <th>Removal Completed</th>
+                                      <th>
+                                        Removal Intimated But Segment Converted
+                                      </th>
+                                      <th>
+                                        Segment Converted for Vehicles not
+                                        Removal Intimated
+                                      </th>
+                                      <th>Removal / Transfer Count</th>
+                                      <th>Deactivated Count</th>
+                                    </tr>
+                                  </tfoot>
+                                </table>
+                              </div>
+                            </div>
+
+                            <!-- 
+                              compliant Tab Content
+                             -->
+
+                            <div
+                              class="tab-pane fade"
+                              id="compliant"
+                              role="tabpanel"
+                            >
+                              <div class="table-responsive">
+                                <table
+                                  id="complaintTable"
+                                  class="table table-striped table-bordered"
+                                >
+                                  <thead class="">
+                                    <tr>
+                                      <th>S.NO</th>
+                                      <th>Complaints Logged Count</th>
+                                      <th>Complaints Closed Count</th>
+                                      <th>
+                                        Complaints Logged But Not Closed Beyond
+                                        48 hrs
+                                      </th>
+                                    </tr>
+                                  </thead>
+                                  <tbody id="complaintTbody">
+                                    <script>
+                                      for (let i = 1; i <= 50; i++) {
+                                        document.querySelector(
+                                          '#complaintTbody'
+                                        ).innerHTML += `<tr>
+                                  <td>${i}</td>
+                                  <td>02/27/2023</td>
+                                  <td>0</td>
+                                  <td>0</td>
+                                </tr>`;
+                                      }
+                                    </script>
+
+                                    <!--  MMMM -->
+                                  </tbody>
+                                  <tfoot>
+                                    <tr>
+                                      <th>S.NO</th>
+                                      <th>Complaints Logged Count</th>
+                                      <th>Complaints Closed Count</th>
+                                      <th>
+                                        Complaints Logged But Not Closed Beyond
+                                        48 hrs
+                                      </th>
+                                    </tr>
+                                  </tfoot>
+                                </table>
+                              </div>
+                            </div>
+
+                            <!-- 
+                              redoNR Tab Content
+                             -->
+
+                            <div
+                              class="tab-pane fade"
+                              id="redoNR"
+                              role="tabpanel"
+                              data-read-aloud-multi-block="true"
+                            >
+                              <div class="table-responsive">
+                                <table
+                                  id="redoNRTable"
+                                  class="table table-striped table-bordered"
+                                >
+                                  <thead class="">
+                                    <tr>
+                                      <th>S.NO</th>
+                                      <th>Redo Intimated Count</th>
+                                      <th>Redo Completed Count</th>
+                                      <th>
+                                        Redo Intimated But Not Completed Beyond
+                                        48 hrs
+                                      </th>
+                                      <th>Nr Count</th>
+                                      <th>Nr Count as % of Active Portfolio</th>
+                                    </tr>
+                                  </thead>
+                                  <tbody id="redoNRTbody">
+                                    <script>
+                                      for (let i = 1; i <= 50; i++) {
+                                        document.querySelector(
+                                          '#redoNRTbody'
+                                        ).innerHTML += `<tr>
+                                  <td>${i}</td>
+                                  <td>02/27/2023</td>
+                                  <td>0</td>
+                                  <td>1</td>
+                                  <td>0</td>
+                                  <td>1</td>
+                                </tr>`;
+                                      }
+                                    </script>
+
+                                    <!--  MMMM -->
+                                  </tbody>
+                                  <tfoot>
+                                    <tr>
+                                      <th>S.NO</th>
+                                      <th>Redo Intimated Count</th>
+                                      <th>Redo Completed Count</th>
+                                      <th>
+                                        Redo Intimated But Not Completed Beyond
+                                        48 hrs
+                                      </th>
+                                      <th>Nr Count</th>
+                                      <th>Nr Count as % of Active Portfolio</th>
+                                    </tr>
+                                  </tfoot>
+                                </table>
+                              </div>
+                            </div>
+                            <div
+                              class="tab-pane fade"
+                              id="cr"
+                              role="tabpanel"
+                              data-read-aloud-multi-block="true"
+                            >
+                              <div class="table-responsive">
+                                <table
+                                  id="crTable"
+                                  class="table table-striped table-bordered"
+                                >
+                                  <thead class="">
+                                    <tr>
+                                      <th>S.NO</th>
+                                      <th>CR OutBound Calls 12 - 8</th>
+                                      <th>CR InBound Calls 12 - 8</th>
+                                      <th>CR OutBound Calls 8 - 4</th>
+                                      <th>CR InBound Calls 8 - 4</th>
+                                      <th>CR OutBound Calls 4 - 12</th>
+                                      <th>CR InBound Calls 4 - 12</th>
+                                      <th>Total OutBound Calls</th>
+                                      <th>Total InBound Calls</th>
+                                      <th>Total Auto Geo Fence Calls Placed</th>
+                                      <th>Total Auto Battery Calls Placed</th>
+                                      <th>
+                                        Total Auto Night Ignition Calls Placed
+                                      </th>
+                                    </tr>
+                                  </thead>
+                                  <tbody id="crTbody">
+                                    <script>
+                                      for (let i = 1; i <= 50; i++) {
+                                        document.querySelector(
+                                          '#crTbody'
+                                        ).innerHTML += `<tr>
+                                <td>${i}</td>
+                                <td>02/27/2023</td>
+                                <td>0</td>
+                                <td>1</td>
+                                <td>${i}</td>
+                                <td>01</td>
+                                <td>0</td>
+                                <td>1</td>
+                                <td>${i}</td>
+                                <td>122</td>
+                                <td>0</td>
+                                <td>1</td>
+                              </tr>`;
+                                      }
+                                    </script>
+
+                                    <!--  MMMM -->
+                                  </tbody>
+                                  <tfoot>
+                                    <tr>
+                                      <th>S.NO</th>
+                                      <th>CR OutBound Calls 12 - 8</th>
+                                      <th>CR InBound Calls 12 - 8</th>
+                                      <th>CR OutBound Calls 8 - 4</th>
+                                      <th>CR InBound Calls 8 - 4</th>
+                                      <th>CR OutBound Calls 4 - 12</th>
+                                      <th>CR InBound Calls 4 - 12</th>
+                                      <th>Total OutBound Calls</th>
+                                      <th>Total InBound Calls</th>
+
+                                      <th>Total Auto Geo Fence Calls Placed</th>
+                                      <th>Total Auto Battery Calls Placed</th>
+                                      <th>
+                                        Total Auto Night Ignition Calls Placed
+                                      </th>
+                                    </tr>
+                                  </tfoot>
+                                </table>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- <div class="table-responsive">
+                            <table
+                              id="installationTable"
+                              class="table table-striped table-bordered"
+                            >
+                              <thead class="">
+                                <tr>
+                                  <th>S.NO</th>
+                                  <th>Date</th>
+                                  <th>Installation Requests</th>
+                                  <th>Installations</th>
+                                  <th>Security Briefings</th>
+                                  <th>Removal Requests</th>
+                                  <th>Removals</th>
+                                </tr>
+                              </thead>
+                              <tbody id="installationTbody">
+                                <script>
+                                  for (let i = 1; i <= 50; i++) {
+                                    document.querySelector(
+                                      '#installationTbody'
+                                    ).innerHTML += `<tr>
+                                  <td>${i}</td>
+                                  <td>02/27/2023</td>
+                                  <td>0</td>
+                                  <td>1</td>
+                                  <td>4</td>
+                                  <td>5</td>
+                                  <td>10</td>
+                                </tr>`;
+                                  }
+                                </script>
+
+                              </tbody>
+                              <tfoot>
+                                <tr>
+                                  <th>S.NO</th>
+                                  <th>Date</th>
+                                  <th>Installation Requests</th>
+                                  <th>Installations</th>
+                                  <th>Security Briefings</th>
+                                  <th>Removal Requests</th>
+                                  <th>Removals</th>
+                                </tr>
+                              </tfoot>
+                            </table>
+                          </div> -->
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3">
+              <div class="row">
+                <div class="col-lg-12 col-md-6 col-sm-12">
+                  <div class="card radius-10 w-100">
+                    <div class="card-body">
+                      <div class="d-flex align-items-center">
+                        <div>
+                          <h5 class="mb-1">Sales Target</h5>
+                        </div>
+                        <div class="font-22 ms-auto">
+                          <i class="bx bx-dots-horizontal-rounded"></i>
+                        </div>
+                      </div>
+                      <div id="chart6"></div>
+                      <div class="d-flex align-items-center">
+                        <div>
+                          <h2 class="mb-0">2248</h2>
+                          <p class="mb-0">/2,800 target</p>
+                        </div>
+                        <div
+                          class="ms-auto d-flex align-items-center border radius-10 px-2"
+                        >
+                          <i class="bx bxs-checkbox font-22 me-1 text-white"></i
+                          ><span>Marketing Sales</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-12 col-md-6 col-sm-12">
+                  <div class="card radius-10 w-100 overflow-hidden">
+                    <div class="card-body">
+                      <p class="mb-1">Overall Sales Performance</p>
+                      <div class="">
+                        <h2 class="mb-0">$84,126.5</h2>
+                        <p class="mb-0">+2.5% vs last month</p>
+                      </div>
+                    </div>
+                    <div class="" id="chart9"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--end page wrapper -->
+      <!--start overlay-->
+      <div class="overlay toggle-icon"></div>
+      <!--end overlay-->
+      <!--Start Back To Top Button-->
+      <a href="javaScript:;" class="back-to-top"
+        ><i class="bx bxs-up-arrow-alt"></i
+      ></a>
+      <!--End Back To Top Button-->
+      <!-- <footer class="page-footer">
+        <p class="mb-0">Copyright © 2021. All right reserved.</p>
+      </footer> -->
+    </div>
+    <!--end wrapper-->
+    <!-- Bootstrap JS -->
+    <!--plugins-->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/plugins/simplebar/js/simplebar.min.js"></script>
+    <script src="assets/plugins/metismenu/js/metisMenu.min.js"></script>
+    <script src="assets/plugins/perfect-scrollbar/js/perfect-scrollbar.js"></script>
+    <script src="assets/plugins/chartjs/chart.min.js"></script>
+    <script src="assets/plugins/vectormap/jquery-jvectormap-2.0.2.min.js"></script>
+    <script src="assets/plugins/vectormap/jquery-jvectormap-world-mill-en.js"></script>
+    <script src="assets/plugins/jquery.easy-pie-chart/jquery.easypiechart.min.js"></script>
+    <script src="assets/plugins/sparkline-charts/jquery.sparkline.min.js"></script>
+    <script src="assets/plugins/jquery-knob/excanvas.js"></script>
+    <script src="assets/plugins/jquery-knob/jquery.knob.js"></script>
+    <script src="assets/plugins/datatable/js/jquery.dataTables.min.js"></script>
+    <script src="assets/plugins/datatable/js/dataTables.bootstrap5.min.js"></script>
+    <script src="assets/plugins/apexcharts-bundle/js/apexcharts.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.3/moment.min.js"></script>
+
+    <script>
+      $(function () {
+        $('.knob').knob();
+      });
+
+      $(window).scroll(function () {
+        var nav = $('.topbar');
+        var top = 100;
+        if ($(window).scrollTop() >= top) {
+          nav.addClass('bg-dark');
+        } else {
+          nav.removeClass('bg-dark');
+        }
+      });
+      var table;
+
+      const createDataTable = (id) => {
+        $(`#${id}`).DataTable();
+        $(`#${id}`).closest('div').addClass('dataTableScroll');
+      };
+      createDataTable('customerSalesTable');
+      createDataTable('financeTable');
+      createDataTable('removalNRTable');
+      createDataTable('complaintTable');
+      createDataTable('redoNRTable');
+      createDataTable('crTable');
+
+      // Call Api Payment API And add Rows
+
+      function getParameter(parameterName) {
+        let parameters = new URLSearchParams(window.location.search);
+        return parameters.get(parameterName);
+      }
+      var token = getParameter('apikey');
+      console.log('token');
+      console.log(token);
+
+      if (!token) {
+        document.body.innerHTML =
+          '<div><h1 class="d-flex justify-content-center align-items-center w-100 p-0 m-0" style="height:100vh;background: #00000078;">Unauthorized Request</h1></div>';
+      }
+
+      (function () {
+        $.ajax({
+          url: 'https://iot.itecknologi.com/crm/controller/paymentapi.php',
+          type: 'POST',
+          dataType: 'json',
+          data: {
+            apikey: token,
+          },
+          success: function (resp) {
+            console.log(resp);
+
+            if (resp['status']) {
+              let prevResponse = resp['pervious'];
+              let currResponse = resp['today'];
+              // Parse JSON data and add rows to table
+              var tableBody = $('#paymentReceiving tbody');
+              console.log(currResponse);
+              table = $('#paymentReceiving').DataTable({
+                lengthChange: false,
+                buttons: ['copy', 'excel', 'pdf', 'print'],
+              });
+
+              table
+                .buttons()
+                .container()
+                .appendTo('#paymentReceiving_wrapper .col-md-6:eq(0)');
+
+              var table_row = table.row
+                .add([
+                  1,
+                  currResponse.Date || '-',
+                  currResponse.LoggedPayments || '-',
+                  currResponse.LoggedAmount || '-',
+                  currResponse.AcceptedPayments || '-',
+                  currResponse.AcceptedAmount || '-',
+                  currResponse.RejectedPayments || '-',
+                  currResponse.RejectedAmount || '-',
+                  currResponse.PendingPayments || '-',
+                  currResponse.PendingAmount || '-',
+                ])
+                .draw(true);
+
+              // var row = $('<tr>').appendTo(tableBody);
+              // $('<td>')
+              //   .text(1 || '-')
+              //   .appendTo(row);
+              // $('<td>')
+              //   .text(currResponse.Date || '-')
+              //   .appendTo(row);
+              // $('<td>')
+              //   .text(currResponse.LoggedPayments || '-')
+              //   .appendTo(row);
+              // $('<td>')
+              //   .text(currResponse.LoggedAmount || '-')
+              //   .appendTo(row);
+              // $('<td>')
+              //   .text(currResponse.AcceptedPayments || '-')
+              //   .appendTo(row);
+
+              // $('<td>')
+              //   .text(currResponse.AcceptedAmount || '-')
+              //   .appendTo(row);
+              // $('<td>')
+              //   .text(currResponse.RejectedPayments || '-')
+              //   .appendTo(row);
+              // $('<td>')
+              //   .text(currResponse.RejectedAmount || '-')
+              //   .appendTo(row);
+              // $('<td>')
+              //   .text(currResponse.PendingPayments || '-')
+              //   .appendTo(row);
+              // $('<td>')
+              //   .text(currResponse.PendingAmount || '-')
+              //   .appendTo(row);
+
+              let snoCount = 2;
+
+              $.each(prevResponse, function (index, item) {
+                console.log('test');
+                table.row
+                  .add([
+                    snoCount++,
+                    moment(item[0].date.split(' ')[0]).format('DD/MM/YYYY'),
+                    item[1] || '-',
+                    item[2] || '-',
+                    item[3] || '-',
+                    item[4] || '-',
+                    item[5] || '-',
+                    item[6] || '-',
+                    item[7] || '-',
+                    item[8] || '-',
+                  ])
+                  .draw(true);
+
+                //   var row = $('<tr>').appendTo(tableBody);
+                //   $('<td>').text(snoCount++).appendTo(row);
+                //   $('<td>')
+                //     .text(
+                //       moment(item[0].date.split(' ')[0]).format('DD/MM/YYYY') || '-'
+                //     )
+                //     .appendTo(row);
+                //   $('<td>')
+                //     .text(item[1] || '-')
+                //     .appendTo(row);
+                //   $('<td>')
+                //     .text(item[2] || '-')
+                //     .appendTo(row);
+                //   $('<td>')
+                //     .text(item[3] || '-')
+                //     .appendTo(row);
+
+                //   $('<td>')
+                //     .text(item[4] || '-')
+                //     .appendTo(row);
+                //   $('<td>')
+                //     .text(item[5] || '-')
+                //     .appendTo(row);
+                //   $('<td>')
+                //     .text(item[6] || '-')
+                //     .appendTo(row);
+                //   $('<td>')
+                //     .text(item[7] || '-')
+                //     .appendTo(row);
+                //   $('<td>')
+                //     .text(item[8] || '-')
+                //     .appendTo(row);
+              });
+            } else {
+              document.body.innerHTML =
+                '<div><h1 class="d-flex justify-content-center align-items-center w-100 p-0 m-0" style="height:100vh;background: #00000078;">' +
+                resp['messages'] +
+                '</h1></div>';
+            }
+          },
+
+          error: function (jqXHR, textStatus, errorThrown) {
+            console.log('Error: ' + errorThrown);
+          },
+        });
+      })();
+
+      // chart 6
+      var options = {
+        chart: {
+          height: 300,
+          type: 'radialBar',
+          toolbar: {
+            show: false,
+          },
+        },
+        plotOptions: {
+          radialBar: {
+            //startAngle: -135,
+            //endAngle: 225,
+            hollow: {
+              margin: 0,
+              size: '78%',
+              //background: '#fff',
+              image: undefined,
+              imageOffsetX: 0,
+              imageOffsetY: 0,
+              position: 'front',
+              dropShadow: {
+                enabled: false,
+                top: 3,
+                left: 0,
+                blur: 4,
+                color: 'rgba(0, 169, 255, 0.25)',
+                opacity: 0.65,
+              },
+            },
+            track: {
+              background: 'rgba(255, 255, 255, 0.15)',
+              //strokeWidth: '67%',
+              margin: 0, // margin is in pixels
+              dropShadow: {
+                enabled: false,
+                top: -3,
+                left: 0,
+                blur: 4,
+                color: 'rgba(0, 169, 255, 0.85)',
+                opacity: 0.65,
+              },
+            },
+            dataLabels: {
+              showOn: 'always',
+              name: {
+                offsetY: -25,
+                show: true,
+                color: '#fff',
+                fontSize: '16px',
+              },
+              value: {
+                formatter: function (val) {
+                  return val + '%';
+                },
+                color: '#fff',
+                fontSize: '45px',
+                show: true,
+                offsetY: 10,
+              },
+            },
+          },
+        },
+        fill: {
+          type: 'gradient',
+          gradient: {
+            shade: 'light',
+            type: 'horizontal',
+            shadeIntensity: 0.5,
+            gradientToColors: ['#fff'],
+            inverseColors: false,
+            opacityFrom: 1,
+            opacityTo: 1,
+            stops: [0, 100],
+          },
+        },
+        colors: ['#fff'],
+        series: [68],
+        stroke: {
+          lineCap: 'round',
+          //dashArray: 4
+        },
+        labels: ['Reached'],
+      };
+      var chart = new ApexCharts(document.querySelector('#chart6'), options);
+      chart.render();
+
+      // chart 9
+      var options = {
+        series: [
+          {
+            name: 'Total Orders',
+            data: [340, 160, 671, 414, 555, 414, 555, 257],
+          },
+        ],
+        chart: {
+          type: 'area',
+          height: 180,
+          toolbar: {
+            show: false,
+          },
+          zoom: {
+            enabled: false,
+          },
+          dropShadow: {
+            enabled: true,
+            top: 3,
+            left: 14,
+            blur: 4,
+            opacity: 0.12,
+            color: '#16bf0b',
+          },
+          sparkline: {
+            enabled: true,
+          },
+        },
+        markers: {
+          size: 0,
+          colors: ['#16bf0b'],
+          strokeColors: '#fff',
+          strokeWidth: 2,
+          hover: {
+            size: 7,
+          },
+        },
+        plotOptions: {
+          bar: {
+            horizontal: false,
+            columnWidth: '45%',
+            endingShape: 'rounded',
+          },
+        },
+        dataLabels: {
+          enabled: false,
+        },
+        stroke: {
+          show: true,
+          width: 2.4,
+          curve: 'smooth',
+        },
+        fill: {
+          type: 'gradient',
+          gradient: {
+            shade: 'light',
+            type: 'vertical',
+            shadeIntensity: 0.5,
+            gradientToColors: ['#fff'],
+            inverseColors: true,
+            opacityFrom: 0.5,
+            opacityTo: 0.2,
+            colorStops: [],
+          },
+        },
+        colors: ['#fff'],
+        xaxis: {
+          categories: [
+            'Jan',
+            'Feb',
+            'Mar',
+            'Apr',
+            'May',
+            'Jun',
+            'Jul',
+            'Aug',
+            'Sep',
+            'Oct',
+            'Nov',
+            'Dec',
+          ],
+        },
+        tooltip: {
+          theme: 'dark',
+          fixed: {
+            enabled: false,
+          },
+          x: {
+            show: false,
+          },
+          y: {
+            title: {
+              formatter: function (seriesName) {
+                return '';
+              },
+            },
+          },
+          marker: {
+            show: false,
+          },
+        },
+      };
+      var chart = new ApexCharts(document.querySelector('#chart9'), options);
+      chart.render();
+    </script>
+    <script src="assets/js/index.js"></script>
+    <!--app JS-->
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

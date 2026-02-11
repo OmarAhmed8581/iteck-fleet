@@ -1,0 +1,646 @@
+{
+    "NotificationId": 583684689,
+    "details": [
+        {
+            "VehicleRegistration": "ABT-886                                           ",
+            "NotificationText": "ABT-886 Ignition Status OFF\r\n0.0 km away from Adda Boti Pal, , Sahiwal, Punjab.\r\nOn 2025-05-13  09:34 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "ABT-886                                           ",
+            "NotificationText": "ABT-886 Ignition Status ON\r\n0.0 km away from Adda Boti Pal, , Sahiwal, Punjab.\r\nOn 2025-05-13  09:37 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "ABT-886                                           ",
+            "NotificationText": "ABT-886 Ignition Status OFF\r\n0.0 km away from Adda Boti Pal, , Sahiwal, Punjab.\r\nOn 2025-05-13  09:38 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "AHC-324                                           ",
+            "NotificationText": "AHC-324 Ignition Status ON\r\n0.0 km away from Anarkali Boutique, Motorway M2, Shahdara, Punjab.\r\nOn 2025-05-13  09:44 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "BXN-559                                           ",
+            "NotificationText": "BXN-559 Ignition Status OFF\r\n0.0 km away from Carpe Diem, , Karachi, Sindh.\r\nOn 2025-05-13  09:41 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CW-2553                                           ",
+            "NotificationText": "CW-2553 Ignition Status ON\r\n0.0 km away from Majid e Sultan, Korangi Shahfaisal Road, Karachi, Sindh.\r\nOn 2025-05-13  09:40 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CW-2553                                           ",
+            "NotificationText": "CW-2553 Ignition Status OFF\r\n0.0 km away from Majid e Sultan, Korangi Shahfaisal Road, Karachi, Sindh.\r\nOn 2025-05-13  09:39 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CX-1600                                           ",
+            "NotificationText": "CX-1600 Ignition Status ON\r\n0.0 km away from Hubco Petrol Station, Hubco Road, Balochistan, Balochistan.\r\nOn 2025-05-13  09:39 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "BNN-530                                           ",
+            "NotificationText": "BNN-530 Ignition Status ON\r\n0.0 km away from Masters Pakwan and Food Center.\r\nOn 2025-05-13  09:39 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CX-1600                                           ",
+            "NotificationText": "CX-1600 Ignition Status OFF\r\n0.0 km away from Hubco Petrol Station, Hubco Road, Balochistan, Balochistan.\r\nOn 2025-05-13  09:37 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CX-1600                                           ",
+            "NotificationText": "CX-1600 Ignition Status ON\r\n0.0 km away from Hubco Petrol Station, Hubco Road, Balochistan, Balochistan.\r\nOn 2025-05-13  09:35 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CW-2555                                           ",
+            "NotificationText": "Do you know ? You have driven your vehicle 101.4 Km today.",
+            "NotificationTitle": "Distance - CW-2555                                                                                                                                                                                      "
+        },
+        {
+            "VehicleRegistration": "ABT-886                                           ",
+            "NotificationText": "Dear Customer, Your Vehicle (ABT-886) made an EXIT from Sahiwal at 2025-05-13  09:31 AM, For more information, call iTecknologi at 021-111-148-325",
+            "NotificationTitle": "City/Fence Exit                                                                                                                                                                                         "
+        },
+        {
+            "VehicleRegistration": "BMY-083                                           ",
+            "NotificationText": "BMY-083 Ignition Status ON\r\n0.0 km away from 4D 6/4, Nazimabad Block 4, Karachi.\r\nOn 2025-05-13  09:30 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "AHC-324                                           ",
+            "NotificationText": "AHC-324 Ignition Status OFF\r\n0.0 km away from Anarkali Boutique, Motorway M2, Shahdara, Punjab.\r\nOn 2025-05-13  09:28 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CW-2553                                           ",
+            "NotificationText": "CW-2553 Ignition Status ON\r\n0.0 km away from Mujtaba Blessing Lawn, Qabrastan Road, Karachi, Sindh.\r\nOn 2025-05-13  09:25 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "BMY-083                                           ",
+            "NotificationText": "BMY-083 Ignition Status OFF\r\n0.0 km away from 4D 6/3, Nazimabad Block 4, Karachi.\r\nOn 2025-05-13  09:24 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CAA-481                                           ",
+            "NotificationText": "CAA-481 Ignition Status OFF\r\n0.0 km away from Engro Foods Limited, Harbour City Driveway, Karachi, Sindh.\r\nOn 2025-05-13  09:24 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "BMY-083                                           ",
+            "NotificationText": "BMY-083 Ignition Status ON\r\n0.0 km away from 4D 6/3, Nazimabad Block 4, Karachi.\r\nOn 2025-05-13  09:23 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CX-1597                                           ",
+            "NotificationText": "Do you know ? You have driven your vehicle 100.0 Km today.",
+            "NotificationTitle": "Distance - CX-1597                                                                                                                                                                                      "
+        },
+        {
+            "VehicleRegistration": "CX-1597                                           ",
+            "NotificationText": "Dear Customer, Your vehicle CX-1597 TOYOTA HIACE is currently surpassing the speed limit 85 Km/h and exceeding that limit by reaching a speed of 92 Km/h. This event occurred on 2025-05-13 09:14:37",
+            "NotificationTitle": "OverSpeeding Alert                                                                                                                                                                                      "
+        },
+        {
+            "VehicleRegistration": "AHC-324                                           ",
+            "NotificationText": "AHC-324 Ignition Status ON\r\n0.0 km away from Ali Medical Store, Lahore Sheikhupura Road, Lahore, Punjab.\r\nOn 2025-05-13  09:13 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "BH-4866                                           ",
+            "NotificationText": "BH-4866 Ignition Status ON\r\n0.0 km away from M&P Courier Service, Okara Road, Okara, Punjab.\r\nOn 2025-05-13  09:12 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "BXN-559                                           ",
+            "NotificationText": "BXN-559 Ignition Status ON\r\n0.0 km away from Grill Tonight, Saudabad Road, Karachi, Sindh.\r\nOn 2025-05-13  09:12 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "ABT-886                                           ",
+            "NotificationText": "ABT-886 Ignition Status OFF\r\n0.0 km away from Choudhary Broast, Liaqat Shaheed Road, Sahiwal, Punjab.\r\nOn 2025-05-13  09:02 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "ABT-886                                           ",
+            "NotificationText": "ABT-886 Ignition Status ON\r\n0.0 km away from Choudhary Broast, Liaqat Shaheed Road, Sahiwal, Punjab.\r\nOn 2025-05-13  09:04 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "ABT-886                                           ",
+            "NotificationText": "ABT-886 Ignition Status OFF\r\n0.0 km away from PSO Petrol Pump, Nishter Road, Sahiwal, Punjab.\r\nOn 2025-05-13  09:08 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "ABT-886                                           ",
+            "NotificationText": "ABT-886 Ignition Status ON\r\n0.0 km away from PSO Petrol Pump, Nishter Road, Sahiwal, Punjab.\r\nOn 2025-05-13  09:09 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "LHE6820248                                        ",
+            "NotificationText": "LHE6820248 Ignition Status OFF\r\n0.0 km away from Eltek WH, , Lahore, Punjab.\r\nOn 2025-05-13  09:04 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "LHE6820248                                        ",
+            "NotificationText": "LHE6820248 Ignition Status ON\r\n0.0 km away from Eltek WH, , Lahore, Punjab.\r\nOn 2025-05-13  09:03 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CW-2553                                           ",
+            "NotificationText": "CW-2553 Ignition Status OFF\r\n0.0 km away from Mujtaba Blessing Lawn, Qabrastan Road, Karachi, Sindh.\r\nOn 2025-05-13  09:02 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CAA-481                                           ",
+            "NotificationText": "Dear Customer, Your vehicle CAA-481 HONDA CITY is currently surpassing the speed limit 85 Km/h and exceeding that limit by reaching a speed of 91 Km/h. This event occurred on 2025-05-13 09:02:24",
+            "NotificationTitle": "OverSpeeding Alert                                                                                                                                                                                      "
+        },
+        {
+            "VehicleRegistration": "CW-2551                                           ",
+            "NotificationText": "CW-2551 Ignition Status OFF\r\n0.0 km away from Hubco Petrol Station, Hubco Road, Balochistan, Balochistan.\r\nOn 2025-05-13  08:59 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "AHC-324                                           ",
+            "NotificationText": "AHC-324 Ignition Status OFF\r\n0.0 km away from Ali Medical Store, Lahore Sheikhupura Road, Lahore, Punjab.\r\nOn 2025-05-13  09:02 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "BH-4866                                           ",
+            "NotificationText": "BH-4866 Ignition Status OFF\r\n0.0 km away from M&P Courier Service, Okara Road, Okara, Punjab.\r\nOn 2025-05-13  08:59 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "LHE6820248                                        ",
+            "NotificationText": "LHE6820248 Ignition Status OFF\r\n0.0 km away from Eltek WH, , Lahore, Punjab.\r\nOn 2025-05-13  08:54 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "LHE6820248                                        ",
+            "NotificationText": "LHE6820248 Ignition Status ON\r\n0.0 km away from Eltek WH, , Lahore, Punjab.\r\nOn 2025-05-13  08:53 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "BH-4866                                           ",
+            "NotificationText": "BH-4866 Ignition Status ON\r\n0.0 km away from M&P Courier Service, Okara Road, Okara, Punjab.\r\nOn 2025-05-13  08:48 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "BNS-669                                           ",
+            "NotificationText": "BNS-669 Ignition Status OFF\r\n0.0 km away from GothMunshi Khan Muhajir, Canal Road, Mirpurkhas, Sindh.\r\nOn 2025-05-13  08:22 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "BNS-669                                           ",
+            "NotificationText": "BNS-669 Ignition Status ON\r\n0.0 km away from GothMunshi Khan Muhajir, Canal Road, Mirpurkhas, Sindh.\r\nOn 2025-05-13  08:23 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "BNS-669                                           ",
+            "NotificationText": "BNS-669 Ignition Status OFF\r\n0.0 km away from GothMunshi Khan Muhajir, Canal Road, Mirpurkhas, Sindh.\r\nOn 2025-05-13  08:23 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CW-2553                                           ",
+            "NotificationText": "Do you know ? You have spent 2000.8 pkr on fuel today.",
+            "NotificationTitle": "Fuel Cost - CW-2553                                                                                                                                                                                     "
+        },
+        {
+            "VehicleRegistration": "CX-1600                                           ",
+            "NotificationText": "CX-1600 Ignition Status OFF\r\n0.0 km away from Hubco Petrol Station, Hubco Road, Balochistan, Balochistan.\r\nOn 2025-05-13  08:40 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CX-1600                                           ",
+            "NotificationText": "CX-1600 Ignition Status ON\r\n0.0 km away from Hubco Petrol Station, Hubco Road, Balochistan, Balochistan.\r\nOn 2025-05-13  08:38 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "AHC-324                                           ",
+            "NotificationText": "Dear Customer, Your Vehicle (AHC-324) made an EXIT from Lahore at 2025-05-13  08:37 AM, For more information, call iTecknologi at 021-111-148-325",
+            "NotificationTitle": "City/Fence Exit                                                                                                                                                                                         "
+        },
+        {
+            "VehicleRegistration": "CX-1597                                           ",
+            "NotificationText": "CX-1597 Ignition Status ON\r\n0.0 km away from Byco Petroleum Pakistan Limited.\r\nOn 2025-05-13  08:37 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "BGG-213                                           ",
+            "NotificationText": "BGG-213 Ignition Status OFF\r\n0.0 km away from 2, Maniya Cooperative Housing Society, Karachi.\r\nOn 2025-05-13  08:37 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CX-1597                                           ",
+            "NotificationText": "CX-1597 Ignition Status OFF\r\n0.0 km away from Byco Petroleum Pakistan Limited.\r\nOn 2025-05-13  08:34 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CX-1600                                           ",
+            "NotificationText": "CX-1600 Ignition Status OFF\r\n0.0 km away from Hubco Petrol Station, Hubco Road, Balochistan, Balochistan.\r\nOn 2025-05-13  08:32 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "AHC-324                                           ",
+            "NotificationText": "Do you know ? You have driven your vehicle 50.1 Km today.",
+            "NotificationTitle": "Distance - AHC-324                                                                                                                                                                                      "
+        },
+        {
+            "VehicleRegistration": "ABT-886                                           ",
+            "NotificationText": "ABT-886 Ignition Status ON\r\n0.0 km away from Chak 99 6 AR, Sahiwal District.\r\nOn 2025-05-13  08:30 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CX-1598                                           ",
+            "NotificationText": "CX-1598 Ignition Status OFF\r\n0.0 km away from Hubco Petrol Station, Hubco Road, Balochistan, Balochistan.\r\nOn 2025-05-13  08:30 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "AHC-324                                           ",
+            "NotificationText": "Do you know ? You have spent 1013.0 pkr on fuel today.",
+            "NotificationTitle": "Fuel Cost - AHC-324                                                                                                                                                                                     "
+        },
+        {
+            "VehicleRegistration": "ALZ-436                                           ",
+            "NotificationText": "ALZ-436 Ignition Status OFF\r\n0.0 km away from almadinah auto spareparts.\r\nOn 2025-05-13  08:20 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CW-2555                                           ",
+            "NotificationText": "CW-2555 Ignition Status ON\r\n0.0 km away from Byco Petroleum Pakistan Limited.\r\nOn 2025-05-13  08:28 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "BGG-213                                           ",
+            "NotificationText": "BGG-213 Ignition Status ON\r\n0.0 km away from Bismillah Tyre Shop, Shaheed e Millat Road, Karachi, Sindh.\r\nOn 2025-05-13  08:25 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CX-1597                                           ",
+            "NotificationText": "CX-1597 Ignition Status ON\r\n0.0 km away from Byco Petroleum Pakistan Limited.\r\nOn 2025-05-13  08:24 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "AKZ-308                                           ",
+            "NotificationText": "AKZ-308 Ignition Status OFF\r\n0.0 km away from Dhq Library, Shaheed Wing Commander Azhar Ismail Road, Faisalabad, Punjab.\r\nOn 2025-05-13  08:16 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CW-2553                                           ",
+            "NotificationText": "CW-2553 Ignition Status ON\r\n0.0 km away from FP69, Port Qasim North Western Industrial Zone, Karachi.\r\nOn 2025-05-13  08:20 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "AHC-324                                           ",
+            "NotificationText": "Dear Customer, Your vehicle AHC-324 SUZUKI CULTUS VXL is currently surpassing the speed limit 85 Km/h and exceeding that limit by reaching a speed of 87 Km/h. This event occurred on 2025-05-13 08:19:52",
+            "NotificationTitle": "OverSpeeding Alert                                                                                                                                                                                      "
+        },
+        {
+            "VehicleRegistration": "BNN-538                                           ",
+            "NotificationText": "BNN-538 Ignition Status OFF\r\n0.0 km away from AA Internet Cable, Badar Street, Karachi, Sindh.\r\nOn 2025-05-13  08:18 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CW-2551                                           ",
+            "NotificationText": "Do you know ? You have spent 2043.8 pkr on fuel today.",
+            "NotificationTitle": "Fuel Cost - CW-2551                                                                                                                                                                                     "
+        },
+        {
+            "VehicleRegistration": "CAA-481                                           ",
+            "NotificationText": "CAA-481 Ignition Status ON\r\n0.0 km away from B65, 5th Street Gulshan e Maymar Sector Z1, Karachi.\r\nOn 2025-05-13  08:17 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CW-2555                                           ",
+            "NotificationText": "CW-2555 Ignition Status OFF\r\n0.0 km away from Byco Petroleum Pakistan Limited.\r\nOn 2025-05-13  08:17 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "BNN-538                                           ",
+            "NotificationText": "BNN-538 Ignition Status ON\r\n0.0 km away from Memons house, Johar Chowrangi Road, Karachi, Sindh.\r\nOn 2025-05-13  08:15 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "ALZ-436                                           ",
+            "NotificationText": "ALZ-436 Ignition Status ON\r\n0.0 km away from Tanveer Ahmed Butt Sanitary Store.\r\nOn 2025-05-13  08:06 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CW-2553                                           ",
+            "NotificationText": "CW-2553 Ignition Status OFF\r\n0.0 km away from PARCO Bin Qasim - SP 06, North Western Industrial Zone Port Qasim, Karachi, Sindh.\r\nOn 2025-05-13  08:08 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "BMY-083                                           ",
+            "NotificationText": "BMY-083 Ignition Status OFF\r\n0.0 km away from 4D 6/3, Nazimabad Block 4, Karachi.\r\nOn 2025-05-13  08:08 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "BMY-083                                           ",
+            "NotificationText": "BMY-083 Ignition Status ON\r\n0.0 km away from 4D 6/3, Nazimabad Block 4, Karachi.\r\nOn 2025-05-13  08:08 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CX-1597                                           ",
+            "NotificationText": "CX-1597 Ignition Status OFF\r\n0.0 km away from Byco Petroleum Pakistan Limited.\r\nOn 2025-05-13  08:07 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "MNE18-779                                         ",
+            "NotificationText": "MNE18-779 Ignition Status OFF\r\n0.0 km away from Nishtar Medical College, , Multan, Punjab.\r\nOn 2025-05-13  08:04 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CW-2551                                           ",
+            "NotificationText": "fencecall_1747105405_CW2551.mp3 13439038 1747105339",
+            "NotificationTitle": "AutoCall                                                                                                                                                                                                "
+        },
+        {
+            "VehicleRegistration": "CW-2551                                           ",
+            "NotificationText": "Do you know ? You have driven your vehicle 52.0 Km today.",
+            "NotificationTitle": "Distance - CW-2551                                                                                                                                                                                      "
+        },
+        {
+            "VehicleRegistration": "CW-2551                                           ",
+            "NotificationText": "Dear Customer, Your Vehicle (CW-2551) made an EXIT from Karachi at 2025-05-13  08:02 AM, For more information, call iTecknologi at 021-111-148-325",
+            "NotificationTitle": "City/Fence Exit                                                                                                                                                                                         "
+        },
+        {
+            "VehicleRegistration": "BZV-060                                           ",
+            "NotificationText": "BZV-060 Ignition Status OFF\r\n0.0 km away from C111, Gulistan e Johar Block 6, Karachi.\r\nOn 2025-05-13  08:01 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "BNS-669                                           ",
+            "NotificationText": "BNS-669 Ignition Status ON\r\n0.0 km away from Makkah Filling Station, Ratnabad Bypass Road, Mirpur Khas, Sindh.\r\nOn 2025-05-13  07:55 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CW-2551                                           ",
+            "NotificationText": "Do you know ? You have spent 1318.7 pkr on fuel today.",
+            "NotificationTitle": "Fuel Cost - CW-2551                                                                                                                                                                                     "
+        },
+        {
+            "VehicleRegistration": "BZV-060                                           ",
+            "NotificationText": "BZV-060 Ignition Status ON\r\n0.0 km away from Sardar Khan and Bros Cement and Block Works.\r\nOn 2025-05-13  08:00 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "BNP-624                                           ",
+            "NotificationText": "BNP-624 Ignition Status OFF\r\n0.0 km away from TCS Cargo GHK, Airport Road, Karachi, Sindh.\r\nOn 2025-05-13  08:00 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "BMY-083                                           ",
+            "NotificationText": "BMY-083 Ignition Status ON\r\n0.0 km away from 4D 6/3, Nazimabad Block 4, Karachi.\r\nOn 2025-05-13  07:59 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "BMY-083                                           ",
+            "NotificationText": "BMY-083 Ignition Status OFF\r\n0.0 km away from 4D 6/3, Nazimabad Block 4, Karachi.\r\nOn 2025-05-13  07:57 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "BMY-083                                           ",
+            "NotificationText": "BMY-083 Ignition Status ON\r\n0.0 km away from 4D 6/3, Nazimabad Block 4, Karachi.\r\nOn 2025-05-13  07:56 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "BZV-060                                           ",
+            "NotificationText": "BZV-060 Ignition Status OFF\r\n0.0 km away from Sardar Khan and Bros Cement and Block Works.\r\nOn 2025-05-13  07:51 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CX-1600                                           ",
+            "NotificationText": "fencecall_1747104596_CX1600.mp3 13438805 1747104567",
+            "NotificationTitle": "AutoCall                                                                                                                                                                                                "
+        },
+        {
+            "VehicleRegistration": "BZV-060                                           ",
+            "NotificationText": "BZV-060 Ignition Status ON\r\n0.0 km away from C111, Gulistan e Johar Block 6, Karachi.\r\nOn 2025-05-13  07:50 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CX-1600                                           ",
+            "NotificationText": "Dear Customer, Your Vehicle (CX-1600) made an EXIT from Karachi at 2025-05-13  07:49 AM, For more information, call iTecknologi at 021-111-148-325",
+            "NotificationTitle": "City/Fence Exit                                                                                                                                                                                         "
+        },
+        {
+            "VehicleRegistration": "CX-1598                                           ",
+            "NotificationText": "fencecall_1747104413_CX1598.mp3 13438755 1747104375",
+            "NotificationTitle": "AutoCall                                                                                                                                                                                                "
+        },
+        {
+            "VehicleRegistration": "CX-1598                                           ",
+            "NotificationText": "Dear Customer, Your Vehicle (CX-1598) made an EXIT from Karachi at 2025-05-13  07:46 AM, For more information, call iTecknologi at 021-111-148-325",
+            "NotificationTitle": "City/Fence Exit                                                                                                                                                                                         "
+        },
+        {
+            "VehicleRegistration": "CX-1598                                           ",
+            "NotificationText": "Do you know ? You have driven your vehicle 51.8 Km today.",
+            "NotificationTitle": "Distance - CX-1598                                                                                                                                                                                      "
+        },
+        {
+            "VehicleRegistration": "CX-1600                                           ",
+            "NotificationText": "Do you know ? You have spent 2010.9 pkr on fuel today.",
+            "NotificationTitle": "Fuel Cost - CX-1600                                                                                                                                                                                     "
+        },
+        {
+            "VehicleRegistration": "BZV-060                                           ",
+            "NotificationText": "BZV-060 Ignition Status OFF\r\n0.0 km away from C111, Gulistan e Johar Block 6, Karachi.\r\nOn 2025-05-13  07:44 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CW-2555                                           ",
+            "NotificationText": "Do you know ? You have driven your vehicle 50.6 Km today.",
+            "NotificationTitle": "Distance - CW-2555                                                                                                                                                                                      "
+        },
+        {
+            "VehicleRegistration": "CX-1597                                           ",
+            "NotificationText": "Do you know ? You have spent 2003.4 pkr on fuel today.",
+            "NotificationTitle": "Fuel Cost - CX-1597                                                                                                                                                                                     "
+        },
+        {
+            "VehicleRegistration": "BNP-624                                           ",
+            "NotificationText": "BNP-624 Ignition Status ON\r\n0.0 km away from 5Star Garments, , Karachi, Sindh.\r\nOn 2025-05-13  07:42 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "BZV-060                                           ",
+            "NotificationText": "BZV-060 Ignition Status ON\r\n0.0 km away from Samosa Pakora shop, , Karachi, Sindh.\r\nOn 2025-05-13  07:26 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CX-1600                                           ",
+            "NotificationText": "Do you know ? You have driven your vehicle 50.2 Km today.",
+            "NotificationTitle": "Distance - CX-1600                                                                                                                                                                                      "
+        },
+        {
+            "VehicleRegistration": "MNE18-779                                         ",
+            "NotificationText": "MNE18-779 Ignition Status ON\r\n0.0 km away from Green Fort Plus, Mattital Road, Multan, Punjab.\r\nOn 2025-05-13  07:25 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CX-1597                                           ",
+            "NotificationText": "fencecall_1747103031_CX1597.mp3 13438451 1747102987",
+            "NotificationTitle": "AutoCall                                                                                                                                                                                                "
+        },
+        {
+            "VehicleRegistration": "CX-1597                                           ",
+            "NotificationText": "Dear Customer, Your Vehicle (CX-1597) made an EXIT from Karachi at 2025-05-13  07:23 AM, For more information, call iTecknologi at 021-111-148-325",
+            "NotificationTitle": "City/Fence Exit                                                                                                                                                                                         "
+        },
+        {
+            "VehicleRegistration": "BZV-060                                           ",
+            "NotificationText": "BZV-060 Ignition Status OFF\r\n0.0 km away from Samosa Pakora shop, , Karachi, Sindh.\r\nOn 2025-05-13  07:21 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CX-1598                                           ",
+            "NotificationText": "Do you know ? You have spent 1002.9 pkr on fuel today.",
+            "NotificationTitle": "Fuel Cost - CX-1598                                                                                                                                                                                     "
+        },
+        {
+            "VehicleRegistration": "AHC-324                                           ",
+            "NotificationText": "AHC-324 Ignition Status ON\r\n0.0 km away from 282, Township Sector D2 Block 9, Lahore.\r\nOn 2025-05-13  07:18 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CW-2553                                           ",
+            "NotificationText": "CW-2553 Ignition Status ON\r\n0.0 km away from Shoemantic, Landhi Road, Karachi, Sindh.\r\nOn 2025-05-13  07:13 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CW-2555                                           ",
+            "NotificationText": "fencecall_1747102199_CW2555.mp3 13438282 1747102181",
+            "NotificationTitle": "AutoCall                                                                                                                                                                                                "
+        },
+        {
+            "VehicleRegistration": "CW-2555                                           ",
+            "NotificationText": "Dear Customer, Your Vehicle (CW-2555) made an EXIT from Karachi at 2025-05-13  07:09 AM, For more information, call iTecknologi at 021-111-148-325",
+            "NotificationTitle": "City/Fence Exit                                                                                                                                                                                         "
+        },
+        {
+            "VehicleRegistration": "CW-2555                                           ",
+            "NotificationText": "Do you know ? You have spent 1033.3 pkr on fuel today.",
+            "NotificationTitle": "Fuel Cost - CW-2555                                                                                                                                                                                     "
+        },
+        {
+            "VehicleRegistration": "LEC18A-7517                                       ",
+            "NotificationText": "LEC18A-7517 Ignition Status OFF\r\n0.0 km away from Ikhlas Pur, , Narowal, Punjab.\r\nOn 2025-05-13  07:08 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CX-1600                                           ",
+            "NotificationText": "Do you know ? You have spent 1008.0 pkr on fuel today.",
+            "NotificationTitle": "Fuel Cost - CX-1600                                                                                                                                                                                     "
+        },
+        {
+            "VehicleRegistration": "CW-2553                                           ",
+            "NotificationText": "CW-2553 Ignition Status OFF\r\n0.0 km away from SSAT Degree College and University.\r\nOn 2025-05-13  07:06 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CX-1597                                           ",
+            "NotificationText": "Do you know ? You have spent 1000.4 pkr on fuel today.",
+            "NotificationTitle": "Fuel Cost - CX-1597                                                                                                                                                                                     "
+        },
+        {
+            "VehicleRegistration": "BZV-060                                           ",
+            "NotificationText": "BZV-060 Ignition Status ON\r\n0.0 km away from Al Madni Welfare Trust, Pehlwan Goth Road, Karachi, Sindh.\r\nOn 2025-05-13  07:01 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CW-2553                                           ",
+            "NotificationText": "CW-2553 Ignition Status ON\r\n0.0 km away from White Rose Secondary School.\r\nOn 2025-05-13  06:49 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CX-1598                                           ",
+            "NotificationText": "CX-1598 Ignition Status ON\r\n0.0 km away from Babar Autos, Landhi Road, Karachi, Sindh.\r\nOn 2025-05-13  06:34 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CW-2551                                           ",
+            "NotificationText": "CW-2551 Ignition Status ON\r\n0.0 km away from Ahmed Clinic, Pavilion End Club Road, Karachi, Sindh.\r\nOn 2025-05-13  06:33 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CX-1598                                           ",
+            "NotificationText": "CX-1598 Ignition Status OFF\r\n0.0 km away from Askari Speciallist Clinic.\r\nOn 2025-05-13  06:31 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CX-1598                                           ",
+            "NotificationText": "CX-1598 Ignition Status ON\r\n0.0 km away from Abbasi Fast Food, Landhi Road, Karachi, Sindh.\r\nOn 2025-05-13  06:31 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "LEC18A-7517                                       ",
+            "NotificationText": "LEC18A-7517 Ignition Status ON\r\n0.1 km away from Chak Atla, Ikhlas Pur Road, Narowal, Punjab.\r\nOn 2025-05-13  06:20 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "LEC18A-7517                                       ",
+            "NotificationText": "LEC18A-7517 Ignition Status OFF\r\n0.1 km away from Chak Atla, Ikhlas Pur Road, Narowal, Punjab.\r\nOn 2025-05-13  06:19 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CX-1598                                           ",
+            "NotificationText": "CX-1598 Ignition Status OFF\r\n0.0 km away from Hero Pakwan Center Landhi.\r\nOn 2025-05-13  06:19 AM",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "CW-2555                                           ",
+            "NotificationText": "CW-2555 Ignition Status ON\r\n0.0 km away from Afza Altaf Park, , Karachi, Sindh.\r\nOn 2025-05-13  06:14 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "LEC18A-7517                                       ",
+            "NotificationText": "LEC18A-7517 Ignition Status ON\r\n0.1 km away from Chak Atla, Ikhlas Pur Road, Narowal, Punjab.\r\nOn 2025-05-13  06:11 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CX-1600                                           ",
+            "NotificationText": "CX-1600 Ignition Status ON\r\n0.0 km away from Al Madni General And Karyana Store.\r\nOn 2025-05-13  06:05 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CX-1598                                           ",
+            "NotificationText": "CX-1598 Ignition Status ON\r\n0.0 km away from Jama Masjid Elahi Sammo Goth.\r\nOn 2025-05-13  06:00 AM",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "CX-1597                                           ",
+            "NotificationText": "latenightcall_1747097415_CX1597.mp3 13437144 1747097409",
+            "NotificationTitle": "AutoCall                                                                                                                                                                                                "
+        },
+        {
+            "VehicleRegistration": "CX-1597                                           ",
+            "NotificationText": "Dear user, Ignition ON of your vehicle: CX-1597 at 2025-05-13  05:50 AM\r\nPlease call 111-148-325 if this activity is suspicious",
+            "NotificationTitle": "Ignition ON                                                                                                                                                                                             "
+        },
+        {
+            "VehicleRegistration": "LE19-3979                                         ",
+            "NotificationText": "Dear user, Ignition OFF of your vehicle: LE19-3979 at 2025-05-13  05:19 AM\r\nPlease call 111-148-325 if this activity is suspicious",
+            "NotificationTitle": "Ignition OFF                                                                                                                                                                                            "
+        },
+        {
+            "VehicleRegistration": "LE19-3979                                         ",
+            "NotificationText": "Do you know ? You have driven your vehicle 201.1 Km today.",
+            "NotificationTitle": "Distance - LE19-3979                                                                                                                                                                                    "
+        },
+        {
+            "VehicleRegistration": "LE19-3979                                         ",
+            "NotificationText": "Dear Customer, Your vehicle LE19-3979 SUZUKI ALTO VX is currently surpassing the speed limit 85 Km/h and exceeding that limit by reaching a speed of 87 Km/h. This event occurred on 2025-05-13 04:23:49",
+            "NotificationTitle": "OverSpeeding Alert                                                                                                                                                                                      "
+        }
+    ],
+    "check": "0"
+}

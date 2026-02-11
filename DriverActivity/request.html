@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Form</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/lobibox@1.2.7/dist/css/lobibox.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/lobibox@1.2.7/dist/css/lobibox.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"
+    />
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        /* height: 100vh; */
+        display: flex;
+        /* justify-content: center; */
+        /* align-items: center; */
+        background-color: #f9f9f9;
+        padding: 10px;
+      }
+
+      .wrapper {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .form-container {
+        max-width: 600px;
+        padding: 20px 40px;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        width: 100%;
+      }
+
+      .form-group {
+        position: relative;
+        margin-bottom: 25px;
+      }
+
+      .form-group input,
+      .form-group textarea,
+      .form-group select {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 16px;
+        background: transparent;
+        transition: 0.3s;
+        width: -webkit-fill-available;
+      }
+
+      .header {
+        position: relative;
+        margin-bottom: 40px;
+      }
+
+      .header h2 {
+        text-align: center;
+        flex-grow: 1;
+        margin: 0;
+      }
+
+      .logo {
+        left: 0;
+        width: 95px;
+        height: 70px;
+      }
+
+      .form-group input:focus,
+      .form-group textarea:focus,
+      .form-group select:focus {
+        outline: none;
+        border-color: #3f51b5;
+        box-shadow: 0 2px 5px rgba(63, 81, 181, 0.2);
+      }
+
+      .form-group label {
+        position: absolute;
+        top: 50%;
+        left: 12px;
+        transform: translateY(-50%);
+        font-size: 16px;
+        color: #3274d8;
+        transition: 0.3s ease;
+        pointer-events: none;
+        background: white;
+        padding: 0 5px;
+      }
+
+      .form-group input:focus + label,
+      .form-group input:not(:placeholder-shown) + label,
+      .form-group textarea:focus + label,
+      .form-group textarea:not(:placeholder-shown) + label,
+      .form-group select:focus + label {
+        top: 0;
+        font-size: 14px;
+        color: #3274d8;
+        font-weight: 400;
+        padding: 0 5px;
+      }
+
+      .form-group input,
+      .form-group textarea {
+        padding-top: 20px;
+      }
+
+      .form-actions {
+        text-align: right;
+      }
+
+      button {
+        padding: 12px 20px;
+        background-color: #3274d8;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+      }
+
+      button:hover {
+        background-color: #3274d8;
+      }
+
+      label[for="message"] {
+        text-align: left;
+        display: inline-block;
+        width: auto;
+      }
+
+      .form-group select:focus + label,
+      .form-group select:not([value=""]) + label {
+        top: 0;
+        font-size: 14px;
+        color: #3274d8;
+        font-weight: 400;
+        padding: 0 5px;
+      }
+
+      select:focus + label,
+      select:valid + label {
+        top: 0;
+        left: 10px;
+        font-size: 12px;
+        color: #ff6600;
+      }
+      #loaderContainer {
+        display: none; /* Hidden by default */
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(0, 0, 0, 0.5); /* Dark background */
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+      }
+
+      .loader {
+        border: 8px solid #f3f3f3; /* Light gray */
+        border-top: 8px solid #3274d8; /* Blue */
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        animation: spin 1s linear infinite;
+      }
+
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="loaderContainer">
+      <div class="loader"></div>
+    </div>
+    <div class="wrapper">
+      <div class="form-container">
+        <div class="header">
+          <img src="./Logo (1).png" alt="Logo" class="logo" />
+          <h2>Employee Request</h2>
+        </div>
+        <form id="saveEmployeinfo">
+          <!-- Staff Name -->
+          <div class="form-group">
+            <input
+              type="text"
+              id="staffName"
+              name="staffName"
+              placeholder=" "
+              required
+            />
+            <label for="staffName">Staff Name</label>
+          </div>
+
+          <!-- Employee -->
+          <div class="form-group">
+            <input
+              type="text"
+              id="employeecode"
+              name="employee"
+              placeholder=" "
+              required
+            />
+            <label for="employee">Employee Code</label>
+          </div>
+
+           <!-- City -->
+           <div class="form-group">
+            <input
+              type="text"
+              id="city"
+              name="city"
+              pl =""
+              required
+            />
+            <label for="contact">City</label>
+          </div>
+
+          <!-- Contact -->
+          <div class="form-group">
+            <input
+              type="text"
+              id="mobileNo"
+              name="mobileNo"
+              data-inputmask="'mask': '0399-99999999'"
+              maxlength="12"
+            />
+            <label for="contact">Contact</label>
+          </div>
+
+          <!-- Department -->
+          <div class="form-group">
+            <input
+              type="text"
+              id="department"
+              name="department"
+              placeholder=" "
+              required
+            />
+            <label for="department">Department</label>
+          </div>
+
+          <!-- Date -->
+
+          <!-- Timing (From-To) -->
+          <div class="form-group">
+            <input type="datetime-local" id="timingto" name="timing" required />
+            <label for="timingto">Timing To</label>
+          </div>
+          <div class="form-group">
+            <input
+              type="datetime-local"
+              id="timingfrom"
+              name="timingfrom"
+              required
+            />
+            <label for="timingfrom">Timing From</label>
+          </div>
+
+          <div class="form-group">
+            <input
+              type="text"
+              id="destination"
+              name="destination"
+              placeholder=" "
+              required
+            />
+            <label for="destination">Pickup Point</label>
+          </div>
+
+          <!-- Destination -->
+          <div class="form-group">
+            <input
+              type="text"
+              id="pickup"
+              name="pickup"
+              placeholder=" "
+              required
+            />
+            <label for="destination">Destination</label>
+          </div>
+
+          <div class="form-group">
+            <input type="number" id="personal" name="person" max="4" required />
+            <label for="personal">Accompany no of person </label>
+          </div>
+          <!-- Email Address -->
+          <div class="form-group">
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder=" "
+              required
+            />
+            <label for="email">Email Address</label>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="form-actions">
+            <button type="submit">Submit</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+
+  <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/3/jquery.inputmask.bundle.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lobibox@1.2.7/dist/js/lobibox.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+
+  <script>
+    let fleetid;
+     $(document).ready(function () {
+      // Get the token from the query parameters
+      user = getQueryParam("q");
+      console.log("fleedUser:", user);
+      const apiUrl =
+        "./controller/check_fleetid.php";
+
+      const formdata = new FormData();
+      formdata.append("username", user);
+
+      $.ajax({
+        url: apiUrl,
+        type: "POST",
+        data: formdata,
+        processData: false, // Do not process data
+        contentType: false, // Do not set content-type (necessary when sending FormData)
+        success: function (data) {
+          console.log("Success data:", data); // Debug log
+          fleetid = data.fleetid
+        },
+        error: function (xhr, status, error) {
+          console.log("Error:", error); // Debug log
+          alert("An error occurred. Please try again.");
+        },
+      });
+     })
+
+     function getQueryParam(param) {
+      const urlParams = new URLSearchParams(window.location.search);
+      return urlParams.get(param);
+    }
+    function showNotification(type, message) {
+      Lobibox.notify(type, {
+        pauseDelayOnHover: true,
+        size: "mini",
+        lines: 5,
+        rounded: true,
+        icon:
+          type === "success"
+            ? "fa-solid fa-circle-check"
+            : "fa-solid fa-circle-xmark",
+        delayIndicator: false,
+        continueDelayOnInactiveTab: false,
+        position: "top right",
+        msg: message,
+        sound: false,
+      });
+    }
+    document.addEventListener("DOMContentLoaded", function () {
+      flatpickr("#timingto", {
+        enableTime: true,
+        noCalendar: false, // Make sure both date and time are selected
+        dateFormat: "Y-m-d H:i", // Ensure correct date-time format
+      });
+      flatpickr("#timingfrom", {
+        enableTime: true,
+        noCalendar: false,
+        dateFormat: "Y-m-d H:i",
+      });
+    });
+
+    function handleLoader(des) {
+      const loaderContainer = document.getElementById("loaderContainer");
+      console.log("Setting loader display to: " + des); // Debugging
+
+      loaderContainer.style.display = des;
+
+      if (des === "block") {
+        document.body.style.overflow = "hidden"; // Disable scrolling
+      } else {
+        document.body.style.overflow = "auto"; // Enable scrolling
+      }
+    }
+
+    document
+      .getElementById("saveEmployeinfo")
+      .addEventListener("submit", function (e) {
+        e.preventDefault(); // Prevent default form submission
+
+        
+        // Form input values
+        let staffName = document.getElementById("staffName").value.trim();
+        let employee = document.getElementById("employeecode").value.trim();
+        let contact = document.getElementById("mobileNo").value.trim();
+        let department = document.getElementById("department").value.trim();
+        let pickuppoint = document.getElementById("pickup").value.trim();
+        let timingto = document.getElementById("timingto").value.trim();
+        let timingfrom = document.getElementById("timingfrom").value.trim();
+        let destination = document.getElementById("destination").value.trim();
+        let destno_of_person = document.getElementById("personal").value.trim();
+        let email = document.getElementById("email").value.trim();
+        let city = document.getElementById("city").value.trim();
+
+        // Ensure all necessary fields are filled out (You can add more validation here)
+        if (
+          !staffName ||
+          !employee ||
+          !contact ||
+          !department ||
+          !pickuppoint ||
+          !timingto ||
+          !timingfrom ||
+          !destination ||
+          !destno_of_person ||
+          !city ||
+          !email
+        ) {
+          showNotification("error", "Please fill in all fields.");
+          return;
+        }
+
+        // Create FormData object and append form data
+        let formData = new FormData();
+        formData.append("staffname", staffName);
+        formData.append("employeecode", employee);
+        formData.append("contact", contact);
+        formData.append("department", department);
+        formData.append("pick", pickuppoint);
+        formData.append("to", `${timingto}:00`);
+        formData.append("from", `${timingfrom}:00`);
+        formData.append("destination", destination);
+        formData.append("no_of_personal", destno_of_person);
+        formData.append("email", email);
+        formData.append("fleetid", fleetid);
+        formData.append("city", city);
+
+
+        // Send data via AJAX
+        $.ajax({
+          url: "./controller/request.php",
+          type: "POST",
+          data: formData,
+          processData: false, // Tell jQuery not to process the data
+          contentType: false, // Tell jQuery not to set contentType
+          beforeSend: function () {
+            handleLoader("flex"); // Show loader before the request is sent
+          },
+          success: function (data) {
+            console.log("Success data:", data); // Debug log
+
+            // Display notification based on response
+            if (data.success) {
+              showNotification("success", data.message);
+            } else {
+              showNotification("error", data.message);
+            }
+          },
+          complete: function () {
+            handleLoader("none"); // Hide loader once request completes
+          },
+          error: function (xhr, status, error) {
+            console.log("Error:", error); // Debug log
+            showNotification("error", "An error occurred. Please try again.");
+          },
+        });
+      });
+  </script>
+</html>

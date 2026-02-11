@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-size: 10px;
+  background-color: rgb(233, 233, 233);
+}
+.flex-container {
+  background-color: white;
+  border-bottom: 1px solid gray;
+  margin-top: 1000px;
+}
+.flex-item-left {
+  margin-left: 20px;
+}
+.flex-item-center {
+  padding: 10px;
+  flex: 20%;
+  border-left: 1px solid gray;
+  margin: -120px 0 0 220px;
+}
+.flex-item-center p {
+  border-bottom: 1px solid gray;
+  margin-left: -11px;
+  padding: 0 0 10px 30px;
+}
+.flex-item-center h4 {
+  margin: 20px 0 0px 30px;
+  color: red;
+  font-size: 20px;
+}
+.flex-item-right {
+  margin: -127px 0 0 960px;
+}
+.span {
+  display: block;
+  color: rgb(204, 198, 198);
+  font-size: 8px;
+}
+.report-container {
+  padding: 5px;
+}
+.report {
+  color: #1770b8;
+  margin-top: -10px;
+  font-size: 12px;
+}
+.report span {
+  font-weight: bold;
+}
+.box {
+  width: 15%;
+  height: 29px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  color: #1770b8;
+  font-size: 13px;
+  padding: 7px 0 0 5px;
+  margin-left: 10px;
+  float: left;
+}
+.price {
+  display: block;
+  color: black;
+  font-weight: bold;
+  padding-top: 15px;
+}
+.icon {
+  margin-top: 15%;
+  padding: 10%;
+  height: 40px;
+  border-radius: 50%;
+}
+.empty_space {
+  background-color: #5596c9;
+  height: 49px;
+  margin: -25% 0 0 78%;
+  border-radius: 0 10px 10px 0;
+}
+.empty_space2 {
+  background-color: #76cb81;
+  height: 49px;
+  margin: -25% 0 0 78%;
+  border-radius: 0 10px 10px 0;
+}
+.box2 {
+  width: 14%;
+  color: #1770b8;
+  font-size: 10px;
+  padding: 10px;
+  margin-left: 5px;
+  float: left;
+}
+.model {
+  font-size: 10px;
+  color: green;
+  margin-top: 20px;
+  display: block;
+}
+.model1 {
+  display: block;
+  margin-top: 20px;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+  background-color: #f2f2f2;
+  border: 1px solid #ddd;
+  margin: 20px 2px 0 2px;
+}
+thead tr th {
+  background-color: #4188bd;
+  border: 1px solid white;
+  color: white;
+}
+th {
+  text-align: left;
+  padding: 10px;
+  font-size: 10px;
+}
+td {
+  text-align: left;
+  padding: 8px;
+  font-size: 10px;
+}
+tr:nth-child(even) {
+  background-color: white;
+}

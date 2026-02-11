@@ -1,0 +1,54 @@
+{
+    "CLId": "13177232",
+    "count": 8,
+    "details": [
+        {
+            "Alertdata": "fencecall",
+            "RegNum": "CW-2555",
+            "AlertType": 2,
+            "Alert": "Left zone Karachi",
+            "PhoneNumber": "03002438858",
+            "Callstatus": "Received"
+        },
+        {
+            "Alertdata": "fencecall",
+            "RegNum": "CX-1597",
+            "AlertType": 2,
+            "Alert": "Left zone Karachi",
+            "PhoneNumber": "03002438858",
+            "Callstatus": "Received"
+        },
+        {
+            "Alertdata": "fencecall",
+            "RegNum": "CX-1598",
+            "AlertType": 2,
+            "Alert": "Left zone Karachi",
+            "PhoneNumber": "03002438858",
+            "Callstatus": "User Rejected"
+        },
+        {
+            "Alertdata": "fencecall",
+            "RegNum": "CX-1600",
+            "AlertType": 2,
+            "Alert": "Left zone Karachi",
+            "PhoneNumber": "03002438858",
+            "Callstatus": "Received"
+        },
+        {
+            "Alertdata": "fencecall",
+            "RegNum": "CW-2551",
+            "AlertType": 2,
+            "Alert": "Left zone Karachi",
+            "PhoneNumber": "03002438858",
+            "Callstatus": "Ringing..."
+        },
+        {
+            "Alertdata": "fencecall",
+            "RegNum": "AHC-324",
+            "AlertType": 2,
+            "Alert": "Left zone Lahore",
+            "PhoneNumber": "03004765731",
+            "Callstatus": "Received"
+        }
+    ]
+}

@@ -1,0 +1,214 @@
+<?php
+require 'vendor/autoload.php';
+
+use PhpOffice\PhpSpreadsheet\Spreadsheet;
+use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
+use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
+use PhpOffice\PhpSpreadsheet\Style\Alignment;
+use PhpOffice\PhpSpreadsheet\Style\Border;
+use PhpOffice\PhpSpreadsheet\Style\Fill;
+use PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
+
+// Set headers for file download
+header('Content-Type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');
+header('Content-Disposition: attachment;filename="Movement_Report.xlsx"');
+header('Cache-Control: max-age=0');
+
+// Get and decode data
+$data = json_decode($_POST['data'] ?? file_get_contents("php://input"), true);
+if (!$data) {
+    die('Invalid JSON');
+}
+
+list($start, $end) = explode(' - ', $data['duration']);
+$startDate = DateTime::createFromFormat('m/d/Y h:i A', trim($start));
+$endDate = DateTime::createFromFormat('m/d/Y h:i A', trim($end));
+$formattedStart = $startDate->format('d-F-Y h:i A');
+$formattedEnd = $endDate->format('d-F-Y h:i A');
+
+$spreadsheet = new Spreadsheet();
+$spreadsheet->removeSheetByIndex(0); // Remove default sheet
+
+foreach ($data['data'] as $vehicleId => $vehicle) {
+    $sheet = $spreadsheet->createSheet();
+    $sheet->setTitle(substr($vehicle['Reg'], 0, 31));
+
+    // Page setup
+    $sheet->getPageSetup()
+        ->setOrientation(PageSetup::ORIENTATION_LANDSCAPE)
+        ->setFitToPage(true)
+        ->setFitToWidth(1);
+    $sheet->getPageSetup()->setRowsToRepeatAtTopByStartAndEnd(7, 7);
+
+    // Row heights for header and title
+    $sheet->getRowDimension('1')->setRowHeight(40);
+    $sheet->getRowDimension('2')->setRowHeight(40);
+    $sheet->getRowDimension('3')->setRowHeight(20);
+
+    // ==== LOGOS ====
+    // === LEFT LOGO ===
+    $logoLeft = new Drawing();
+    $logoLeft->setName('Logo Left');
+    $logoLeft->setPath('./assets/Images/download.png');
+    $logoLeft->setHeight(100);
+    $logoLeft->setCoordinates('A1');
+    $logoLeft->setOffsetX(30); // match the offset for symmetry
+    $logoLeft->setOffsetY(10); // vertical offset to help center it
+    $logoLeft->setWorksheet($sheet);
+
+    // === RIGHT LOGO ===
+    $logoRight = new Drawing();
+    $logoRight->setName('Logo Right');
+    $logoRight->setPath('./assets/Images/download 1.png');
+    $logoRight->setHeight(100);
+    $logoRight->setOffsetX(20); // match the offset for symmetry
+    $logoRight->setOffsetY(10); // match the offset for symmetry
+    $logoRight->setCoordinates('H1');
+    $logoRight->setWorksheet($sheet);
+    
+    // === MERGE FOR TITLE AREA ===
+    // Merge from B1 to G2 (spans two rows)
+    $sheet->mergeCells('B1:G2');
+    $sheet->mergeCells('A1:A3');
+    $sheet->mergeCells('H1:H3');
+    $sheet->setCellValue('B1', 'Movement Report');
+
+    // Style title
+    $sheet->getStyle('B1')->applyFromArray([
+        'font' => ['bold' => true, 'size' => 22],
+        'alignment' => [
+            'horizontal' => Alignment::HORIZONTAL_CENTER,
+            'vertical' => Alignment::VERTICAL_CENTER
+        ]
+    ]);
+    
+
+    $sheet->mergeCells('B3:G3');
+    $sheet->setCellValue('B3', 'Report Period: '.$formattedStart.' to '.$formattedEnd.'');
+    $sheet->getStyle('B3')->applyFromArray([
+        'alignment' => [
+            'horizontal' => Alignment::HORIZONTAL_CENTER,
+            'vertical' => Alignment::VERTICAL_CENTER
+        ]
+    ]);
+    // === Empty Row After Title (Row 4)
+    $sheet->mergeCells('A4:H4');
+
+    // === VEHICLE INFO (Rows 5–7)
+    $sheet->fromArray(['Vehicle No.', 'Make / Model', 'Engine No.'], null, 'A5');
+    $sheet->fromArray([$vehicle['Reg'], $vehicle['Make'] .'/'. $vehicle['Model'] , $vehicle['Engine']], null, 'A6');
+
+    $sheet->fromArray(['Chassis No.', 'Year', 'Color'], null, 'A7');
+    $sheet->fromArray([$vehicle['Chassis'], '', 'Sand Beige'], null, 'A8');
+
+    // Style vehicle info
+    $sheet->getStyle('A5:C5')->applyFromArray([
+        'font' => [
+            'bold' => true,
+            'color' => ['rgb' => 'FFFFFF'] // White text color
+        ],
+        'fill' => [
+            'fillType' => Fill::FILL_SOLID,
+            'startColor' => ['rgb' => '538dd5']
+        ],
+    ]);
+    $sheet->getStyle('A5:C6')->applyFromArray([
+        'alignment' => ['horizontal' => Alignment::HORIZONTAL_CENTER],
+        'borders' => ['allBorders' => ['borderStyle' => Border::BORDER_THIN]]
+    ]);
+    $sheet->getStyle('A7:C7')->applyFromArray([
+        'font' => [
+            'bold' => true,
+            'color' => ['rgb' => 'FFFFFF'] // White text color
+        ],
+        'fill' => [
+            'fillType' => Fill::FILL_SOLID,
+            'startColor' => ['rgb' => '538dd5']
+        ],
+    ]);
+
+    $sheet->getStyle('A7:C8')->applyFromArray([
+        'alignment' => ['horizontal' => Alignment::HORIZONTAL_CENTER],
+        'borders' => ['allBorders' => ['borderStyle' => Border::BORDER_THIN]]
+    ]);
+
+    // === Empty Row After Vehicle Info (Row 9)
+    $sheet->mergeCells('A9:H9');
+
+    // === SUMMARY INFO (Rows 10–11)
+    $sheet->fromArray(['Total Distance', 'Total Fuel Burned', 'Total Fuel Cost'], null, 'A10');
+    $sheet->fromArray([
+        $vehicle['Distance'],
+        $vehicle['Fuel Burned'],
+        $vehicle['Fuel Cost'],
+    ], null, 'A11');
+
+    $sheet->getStyle('A10:C10')->applyFromArray([
+        'font' => [
+            'bold' => true,
+            'color' => ['rgb' => 'FFFFFF'] // White text color
+        ],
+        'alignment' => ['horizontal' => Alignment::HORIZONTAL_CENTER],
+        'fill' => [
+            'fillType' => Fill::FILL_SOLID,
+            'startColor' => ['rgb' => '538dd5']
+        ],
+        'borders' => ['allBorders' => ['borderStyle' => Border::BORDER_THIN]]
+    ]);
+    $sheet->getStyle('A10:C11')->applyFromArray([
+        'alignment' => ['horizontal' => Alignment::HORIZONTAL_CENTER],
+        'borders' => ['allBorders' => ['borderStyle' => Border::BORDER_THIN]]
+    ]);
+
+    // === Empty Row Before Table (Row 12)
+    $sheet->mergeCells('A12:H12');
+
+    // === TABLE HEADER START (Row 13)
+    $headers = ['Start Date', 'Ignition', 'Speed (Km/Hr)', 'Status', 'Location', 'Longitude', 'Latitude', 'Distance (km)'];
+    $sheet->fromArray($headers, null, 'A13');
+
+    $sheet->getStyle('A13:H13')->applyFromArray([
+        'font' => [
+            'bold' => true,
+            'color' => ['rgb' => 'FFFFFF'] // White text color
+        ],
+        'alignment' => ['horizontal' => Alignment::HORIZONTAL_CENTER],
+        'fill' => [
+            'fillType' => Fill::FILL_SOLID,
+            'startColor' => ['rgb' => '538dd5']
+        ],
+        'borders' => ['allBorders' => ['borderStyle' => Border::BORDER_THIN]]
+    ]);
+
+    // === VEHICLE DATA (from Row 14 onwards)
+    $row = 14;
+    foreach ($vehicle['data'] as $v) {
+        $sheet->fromArray([
+            $v['Time'],
+            $v['Ignition'] ? 'On' : 'Off',
+            $v['Speed'] ? $v['Speed'] : '0',
+            $v['Status'],
+            $v['Location'],
+            $v['Long'],
+            $v['Lat'],
+            $v['Mileage'] ? $v['Mileage'] : '0'
+        ], null, "A$row");
+
+        $sheet->getStyle("A$row:H$row")->applyFromArray([
+            'alignment' => ['horizontal' => Alignment::HORIZONTAL_CENTER],
+            'borders' => ['allBorders' => ['borderStyle' => Border::BORDER_THIN]]
+        ]);
+        $row++;
+    }
+
+    // Auto-width columns
+    foreach (range('A', 'H') as $col) {
+        $sheet->getColumnDimension($col)->setAutoSize(true);
+    }
+}
+
+$spreadsheet->setActiveSheetIndex(0);
+$writer = new Xlsx($spreadsheet);
+$writer->save('php://output');
+exit;
+?>
